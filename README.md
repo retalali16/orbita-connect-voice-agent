@@ -311,7 +311,3 @@ The design draws on recent work in spoken dialogue, Arabic NLP and retrieval-aug
 <a href="https://github.com/retalali16/orbita-connect-voice-agent/graphs/contributors">
   <img src="https://contrib.rocks/image?repo=retalali16/orbita-connect-voice-agent" alt="Contributors" />
 </a>
-
-## Disclaimer
-
-Orbita Connect is built around a fictional telecom operator and synthetic data. It is a demonstration and research project, not a production telecom service. All customer records in this repository are synthetic.
