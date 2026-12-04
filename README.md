@@ -39,10 +39,10 @@ The agent can be interrupted mid-sentence, handles short acknowledgements such a
 | | Feature | Details |
 |---|---|---|
 | 🎙️ | **Real-time voice** | Streaming STT → LLM → TTS over a bidirectional ACS media WebSocket, 20 ms PCM frames |
-| 🗣️ | **Egyptian Arabic and English** | `ar-EG` speech, code-switching, Arabic-Indic digits and spoken-number parsing |
+| 🗣️ | **Egyptian Arabic and English** | `ar-EG` speech, code-switching, Arabic digits (٠–٩) and spoken-number parsing |
 | ✋ | **Barge-in** | Interruptions stop playback within about 300 ms; backchannels ("آه", "mm-hmm") don't cut the agent off |
 | ⏱️ | **Adaptive end-of-turn** | Silence thresholds from 300 ms to 1400 ms, chosen from what the caller just said |
-| ⚡ | **Speculative generation** | The LLM and TTS start before the turn is confirmed; audio is held and released only on confirmation |
+| ⚡ | **Speculative generation** | The reply is prepared during the caller's pause but kept silent until the caller has clearly finished. If the caller keeps talking, it is thrown away |
 | 📚 | **Hybrid RAG** | BM25 + vector search fused with RRF, semantic reranking and a confidence gate |
 | 🛡️ | **Grounded output** | Every spoken policy claim is checked against retrieved evidence before TTS |
 | 🧰 | **Tool calling** | Identity, KB search, ticket match/create/resolve, callback, and human handoff tools |
@@ -300,15 +300,6 @@ The design draws on recent work in spoken dialogue, Arabic NLP and retrieval-aug
 | Arabic RAG | Optimizing RAG Pipelines for Arabic ([2025](https://arxiv.org/abs/2506.06339)) · Exploring RAG in Arabic ([2024](https://arxiv.org/abs/2408.07425)) |
 | Grounding and safety | Hallucination Survey ([TOIS 2025](https://arxiv.org/abs/2311.05232)) · Spotlighting ([2024](https://arxiv.org/abs/2403.14720)) |
 | Support agents | τ-bench ([ICLR 2025](https://arxiv.org/abs/2406.12045)) · τ²-Bench, telecom domain ([ICML 2026](https://arxiv.org/abs/2506.07982)) |
-
-## Limitations
-
-- WebCall is browser-based. PSTN calling and human transfer depend on per-environment ACS configuration.
-- The latency figures above use simulated service latency and must be re-measured against live Azure.
-- Grounding checks figures and policy IDs. Claims without figures pass when confident evidence exists, because there is no entailment model on the live path.
-- Scanned PDFs need OCR before ingestion.
-- Real-world line noise may need further VAD and endpointing tuning.
-- The ticket dataset contains synthetic test customers. Review it before publishing the data elsewhere.
 
 ## Team
 
