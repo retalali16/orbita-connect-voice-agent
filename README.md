@@ -306,6 +306,7 @@ The design draws on recent work in spoken dialogue, Arabic NLP and retrieval-aug
 | Name | GitHub | Role |
 |---|---|---|
 | Retal Ashraf Ali | [@retalali16](https://github.com/retalali16) | Maintainer |
+| Ahmed Ramadan | [@AhmedRamadana](https://github.com/AhmedRamadana) | Contributor |
 
 <a href="https://github.com/retalali16/orbita-connect-voice-agent/graphs/contributors">
   <img src="https://contrib.rocks/image?repo=retalali16/orbita-connect-voice-agent" alt="Contributors" />
