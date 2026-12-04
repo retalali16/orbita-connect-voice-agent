@@ -1,0 +1,185 @@
+{
+  "synthetic": true,
+  "notice": "SYNTHETIC DEMO DATA - fictional customers and tickets of a fictional telecom operator, not real records",
+  "dataset": "historical-tickets",
+  "version": "2.0.0",
+  "business": "fictional telecom operator 'Orbita Connect': home internet, postpaid lines, devices",
+  "ticket_text_language": "ar",
+  "generator": "python -m scripts.generate_ticket_dataset",
+  "random_seed": 20261101,
+  "anchor_date": "2026-11-01T09:00:00Z",
+  "identifier_prefixes": {
+    "customer": "SYN-CUST-",
+    "call": "SYN-CALL-",
+    "ticket": "SYN-TCK-"
+  },
+  "test_phone_numbers": "+999000NNNNNN (country code 999 is unassigned; never a real subscriber)",
+  "phone_hash": "not stored; computed at import as HMAC-SHA256(SECURITY_PHONE_HASH_PEPPER, digits of the test phone) by app.database.repositories.calls.hash_phone - the same function used for live callers",
+  "schema_mapping": {
+    "customers": {
+      "id": "customers.id",
+      "display_name": "customers.display_name",
+      "preferred_language": "customers.preferred_language",
+      "phone_masked": "customers.phone_masked",
+      "synthetic_test_phone": "-> customers.phone_hash",
+      "account_number, home_package": "file only"
+    },
+    "calls": {
+      "id": "calls.id",
+      "customer_id": "calls.customer_id",
+      "caller_phone_masked": "calls.caller_phone_masked",
+      "status": "calls.status",
+      "language": "calls.language",
+      "started_at": "calls.started_at",
+      "ended_at": "calls.ended_at",
+      "duration_s": "calls.duration_s",
+      "end_reason": "calls.end_reason"
+    },
+    "tickets": {
+      "ticket_ref": "tickets.ticket_ref",
+      "customer_id": "tickets.customer_id",
+      "call_id": "tickets.call_id",
+      "last_call_id": "tickets.last_call_id",
+      "issue_fingerprint": "tickets.issue_fingerprint",
+      "category": "tickets.category",
+      "summary": "tickets.summary",
+      "status": "tickets.status",
+      "priority": "tickets.priority",
+      "created_at": "tickets.created_at",
+      "updated_at": "tickets.updated_at",
+      "resolved_at": "tickets.resolved_at",
+      "notes": "tickets.notes (previous_agent_notes + resolution_summary, one line each, newest last)",
+      "subject, subcategory, customer_request, related_order_id, related_policy_ids, facts, channel, language, assigned_team, escalation_status, reopened_count, tags, last_activity_at": "file only"
+    }
+  },
+  "allowed_values": {
+    "category": [
+      "billing",
+      "technical",
+      "account",
+      "cancellation",
+      "complaint",
+      "delivery",
+      "other"
+    ],
+    "status": [
+      "open",
+      "in_progress",
+      "resolved",
+      "closed"
+    ],
+    "priority": [
+      "normal",
+      "high"
+    ]
+  },
+  "statistics": {
+    "customers": 60,
+    "calls": 158,
+    "tickets": 145,
+    "by_status": {
+      "open": 22,
+      "in_progress": 27,
+      "resolved": 74,
+      "closed": 22
+    },
+    "by_priority": {
+      "normal": 117,
+      "high": 28
+    },
+    "by_category": {
+      "billing": 39,
+      "technical": 58,
+      "account": 20,
+      "cancellation": 10,
+      "complaint": 5,
+      "delivery": 7,
+      "other": 6
+    },
+    "by_subcategory": {
+      "internet_outage": 15,
+      "slow_speed": 14,
+      "quota_exhausted": 7,
+      "router_faulty": 16,
+      "plan_upgrade": 8,
+      "plan_downgrade": 2,
+      "invoice_dispute": 6,
+      "late_payment_suspension": 15,
+      "payment_failed": 7,
+      "duplicate_charge": 9,
+      "cancellation_etf": 5,
+      "cooling_off_cancellation": 3,
+      "relocation": 4,
+      "installation_delay": 2,
+      "technician_no_show": 2,
+      "sim_replacement": 3,
+      "ownership_transfer": 3,
+      "device_refund_delay": 2,
+      "device_defect": 3,
+      "device_warranty": 1,
+      "device_delivery_delay": 2,
+      "device_not_received": 5,
+      "device_order_cancellation": 2,
+      "escalation_request": 1,
+      "coverage_inquiry": 5,
+      "complaint_service": 3
+    },
+    "reopened": 13,
+    "follow_up_required": 28,
+    "recently_resolved": 8,
+    "old_resolved": 52,
+    "customer_profiles": {
+      "no_tickets": 8,
+      "one_ticket": 14,
+      "multiple_tickets": 38
+    }
+  },
+  "files": [
+    {
+      "file": "customers.jsonl",
+      "format": "application/x-ndjson",
+      "records": 60,
+      "bytes": 20496,
+      "sha256": "9b34e3456a413762b86268cbbf33ae4b1e0993ee44bbeb5995c398d902d0d59b",
+      "description": "Synthetic customers -> table customers (phone_hash computed at import).",
+      "blob_archive_path": "seed-data/historical-tickets/2.0.0/customers.jsonl"
+    },
+    {
+      "file": "calls.jsonl",
+      "format": "application/x-ndjson",
+      "records": 158,
+      "bytes": 44082,
+      "sha256": "8e136c53671e9e49fdae5a7f9807b45e48f40480a9b634087794be84ee47e728",
+      "description": "Historical calls referenced by tickets.call_id / last_call_id -> table calls.",
+      "blob_archive_path": "seed-data/historical-tickets/2.0.0/calls.jsonl"
+    },
+    {
+      "file": "tickets.jsonl",
+      "format": "application/x-ndjson",
+      "records": 145,
+      "bytes": 290639,
+      "sha256": "a11659f1e039a8505ca4b502d4b21488ddadb728aca66c2e1bf60319f0dd6a84",
+      "description": "Historical tickets (Arabic text) with full metadata -> table tickets.",
+      "blob_archive_path": "seed-data/historical-tickets/2.0.0/tickets.jsonl"
+    },
+    {
+      "file": "tickets.csv",
+      "format": "text/csv",
+      "records": 145,
+      "bytes": 52900,
+      "sha256": "3b8441bc1fc521b391e145071902f7c72aaf63ff177f1dbf36b9b867c636fe0a",
+      "description": "Flat view of tickets for inspection.",
+      "blob_archive_path": "seed-data/historical-tickets/2.0.0/tickets.csv"
+    },
+    {
+      "file": "customer_ticket_map.csv",
+      "format": "text/csv",
+      "records": 60,
+      "bytes": 8087,
+      "sha256": "69314e282aeab7ebfc255ce431420a3d6196d17c43b0ae3e512f6d51676cf62d",
+      "description": "Customer -> ticket mapping for test calls.",
+      "blob_archive_path": "seed-data/historical-tickets/2.0.0/customer_ticket_map.csv"
+    }
+  ],
+  "import": "python -m scripts.seed_historical_tickets --data-dir data/seed/historical_tickets"
+}

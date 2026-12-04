@@ -1,0 +1,21 @@
+{
+  "IsEncrypted": false,
+  "Values": {
+    "FUNCTIONS_WORKER_RUNTIME": "python",
+    "AzureWebJobsStorage": "UseDevelopmentStorage=true",
+    "POST_CALL_QUEUE": "post-call",
+    "POST_CALL_MAX_DELIVERY_COUNT": "10",
+    "ServiceBusConnection__fullyQualifiedNamespace": "<namespace>.servicebus.windows.net",
+    "SQL_URL": "mssql+aioodbc://@<server>.database.windows.net:1433/<db>?driver=ODBC+Driver+18+for+SQL+Server&Encrypt=yes",
+    "SQL_USE_MANAGED_IDENTITY": "true",
+    "REDIS_URL": "rediss://<cache>.redis.cache.windows.net:6380/0",
+    "REDIS_USE_ENTRA_ID": "true",
+    "REDIS_ENTRA_PRINCIPAL_ID": "<managed identity object id>",
+    "BLOB_ACCOUNT_URL": "https://<account>.blob.core.windows.net",
+    "AZURE_OPENAI_ENDPOINT": "https://<aoai>.openai.azure.com",
+    "AZURE_OPENAI_CHAT_DEPLOYMENT": "<chat deployment>",
+    "ACS_ENDPOINT": "https://<acs>.communication.azure.com",
+    "ACS_CALLBACK_BASE_URL": "https://<orchestrator host>",
+    "SECURITY_URL_SIGNING_KEY": "<same secret as the orchestrator, via Key Vault reference>"
+  }
+}

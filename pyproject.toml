@@ -1,0 +1,63 @@
+[project]
+name = "call-center-agent"
+version = "1.0.0"
+description = "Real-time AI voice call center on Azure Communication Services"
+requires-python = ">=3.12"
+readme = "README.md"
+
+[tool.ruff]
+line-length = 120
+target-version = "py312"
+extend-exclude = [".venv", "app/database/migrations/versions"]
+
+[tool.ruff.lint]
+select = ["E", "F", "W", "I", "B", "UP", "ASYNC", "RUF", "SIM", "PL", "BLE", "S", "T20"]
+ignore = [
+    "PLR0913",  # many-arguments: DI constructors legitimately take several collaborators
+    "PLR2004",  # magic values in comparisons: audio thresholds are documented constants
+    "PLR0911",
+    "PLR0912",
+    "PLR0915",
+    "RUF001",   # Arabic text is intentional
+    "RUF002",
+    "RUF003",
+    "S101",     # asserts are used in tests only (per-file below)
+    "PLC0415",  # lazy imports keep optional native SDKs (Speech) and Functions deps off the import path
+    "PLR0917",  # DI constructors
+]
+
+[tool.ruff.lint.per-file-ignores]
+"tests/**" = ["S101", "S105", "S106", "PLC0415", "BLE001", "S311", "ASYNC109", "ASYNC110", "SIM108", "SIM117",
+              "RUF005", "RUF012", "RUF059"]
+"tests/performance/**" = ["T201", "ASYNC230"]  # benchmarks print and write their report
+"scripts/**" = ["T201"]
+"app/core/telemetry.py" = ["S105"]  # metric names, not secrets
+
+[tool.mypy]
+python_version = "3.12"
+strict = true
+warn_unreachable = true
+ignore_missing_imports = true
+plugins = ["pydantic.mypy"]
+exclude = ["^tests/", "^\\.venv/", "migrations/versions"]
+
+[[tool.mypy.overrides]]
+module = ["azure.cognitiveservices.*", "azure.functions.*"]
+ignore_missing_imports = true
+follow_imports = "skip"
+
+[tool.pytest.ini_options]
+asyncio_mode = "auto"
+asyncio_default_fixture_loop_scope = "function"
+testpaths = ["tests"]
+markers = [
+    "integration: requires local emulators (Redis, Azurite) started via docker-compose",
+    "live: requires real Azure resources and credentials",
+    "performance: latency benchmarks",
+]
+# Benchmarks have absolute timing budgets: run them alone with `pytest -m performance`.
+addopts = "-ra --strict-markers -m 'not performance'"
+
+[tool.coverage.run]
+source = ["app"]
+branch = true

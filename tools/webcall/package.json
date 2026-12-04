@@ -1,0 +1,15 @@
+{
+  "name": "orbita-webcall",
+  "private": true,
+  "description": "Bundles the ACS Calling SDK for the development web-call page (app/static/webcall).",
+  "scripts": {
+    "build": "esbuild src/main.js --bundle --format=iife --minify --target=es2020 --outfile=../../app/static/webcall/calling.js"
+  },
+  "dependencies": {
+    "@azure/communication-calling": "1.46.1",
+    "@azure/communication-common": "2.5.0"
+  },
+  "devDependencies": {
+    "esbuild": "0.24.2"
+  }
+}

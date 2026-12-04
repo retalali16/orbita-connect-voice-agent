@@ -1,0 +1,41 @@
+# Local development + integration-test dependencies.
+#   docker compose up -d redis azurite          # emulators only (integration tests)
+#   docker compose up --build                   # full stack (needs real Azure ACS/Speech/OpenAI in .env)
+services:
+  redis:
+    image: redis:7.4-alpine
+    command: ["redis-server", "--save", "", "--appendonly", "no"]
+    ports: ["6379:6379"]
+    healthcheck:
+      test: ["CMD", "redis-cli", "ping"]
+      interval: 2s
+      timeout: 2s
+      retries: 20
+
+  azurite:
+    image: mcr.microsoft.com/azure-storage/azurite:3.35.0
+    # --location /data + a named volume: without them Azurite wrote into the container's own layer and
+    # every transcript was lost whenever the container was recreated.
+    command: ["azurite-blob", "--blobHost", "0.0.0.0", "--blobPort", "10000", "--location", "/data",
+              "--skipApiVersionCheck", "--loose"]
+    ports: ["10000:10000"]
+    volumes: ["azuritedata:/data"]
+
+  app:
+    build: .
+    env_file: .env
+    environment:
+      ENVIRONMENT: development
+      REDIS_URL: redis://redis:6379/0
+      BLOB_CONNECTION_STRING: >-
+        DefaultEndpointsProtocol=http;AccountName=devstoreaccount1;AccountKey=Eby8vdM02xNOcqFlqUwJPLlmEtlCDXJ1OUzFT50uSRZ6IFsuFq2UVErCz4I6tq/K1SZFPTOtr/KBHBeksoGMGw==;BlobEndpoint=http://azurite:10000/devstoreaccount1;
+      SQL_URL: sqlite+aiosqlite:////data/local.db
+    volumes: ["appdata:/data"]
+    ports: ["8000:8000"]
+    depends_on:
+      redis: { condition: service_healthy }
+      azurite: { condition: service_started }
+
+volumes:
+  appdata:
+  azuritedata:

@@ -1,0 +1,11 @@
+{
+  "IsEncrypted": false,
+  "Values": {
+    "AzureWebJobsStorage__accountName": "<storage-account>",
+    "ServiceBusConnection__fullyQualifiedNamespace": "<servicebus-namespace>.servicebus.windows.net",
+    "POST_CALL_QUEUE": "post-call",
+    "POST_CALL_MAX_DELIVERY_COUNT": "10",
+    "FUNCTIONS_EXTENSION_VERSION": "~4",
+    "FUNCTIONS_WORKER_RUNTIME": "python"
+  }
+}

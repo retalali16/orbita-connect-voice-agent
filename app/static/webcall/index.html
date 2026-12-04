@@ -1,0 +1,270 @@
+<!doctype html>
+<html lang="en" dir="ltr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Orbita Connect · Customer Care</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Ccircle cx='32' cy='32' r='14' fill='%23775ce0'/%3E%3Cellipse cx='32' cy='32' rx='28' ry='11' fill='none' stroke='%23b08bff' stroke-width='4' transform='rotate(-25 32 32)'/%3E%3C/svg%3E">
+<style>
+  /* Orbita's call screen: soft lavender outside, a calm midnight call surface, and a friendly AI avatar. */
+  :root {
+    --page: #f5f2fc; --page-2: #e9e4f5; --ink: #211b35; --muted: #746c87; --line: #ded8ed; --card: #fff;
+    --brand: #775ce0; --brand-2: #b08bff; --brand-soft: #eee7ff;
+    --phone: #151321; --phone-2: #211d37; --on-phone: #fbf9ff; --on-phone-muted: #aaa3c2;
+    --green: #31bd83; --red: #f15b72; --btn: rgba(255,255,255,.10); --btn-hover: rgba(255,255,255,.19);
+    --font: "Segoe UI", "IBM Plex Sans Arabic", Tahoma, sans-serif;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root:not([data-theme="light"]) { --page: #100e19; --page-2: #181427; --ink: #f0ecf8; --muted: #aaa2bd; --line: #302a41; --card: #1c1928; --brand-soft: #2c2347; color-scheme: dark; }
+  }
+  * { box-sizing: border-box; }
+  html, body { height: 100%; }
+  body {
+    margin: 0; font-family: var(--font); color: var(--ink);
+    background: radial-gradient(850px 520px at 82% 0%, #e3d9ff 0%, transparent 62%), radial-gradient(700px 440px at 8% 82%, #f4e5f2 0%, transparent 64%), linear-gradient(180deg, var(--page), var(--page-2));
+    background-attachment: fixed; background-color: var(--page-2);
+    display: flex; flex-direction: column; min-height: 100vh;
+  }
+
+  /* ---- header ---- */
+  .top { display: flex; align-items: center; justify-content: space-between; gap: 12px; padding: 14px max(16px, 3vw); }
+  .brand { display: flex; align-items: center; gap: 10px; font-weight: 600; font-size: 17px; letter-spacing: .2px; }
+  .brand svg { width: 34px; height: 34px; }
+  .brand small { display: block; font-weight: 400; font-size: 12px; color: var(--muted); }
+  .env { font-size: 12px; color: var(--muted); border: 1px solid var(--line); background: var(--card); border-radius: 999px; padding: 4px 12px; display: flex; align-items: center; gap: 6px; }
+  .env i { width: 7px; height: 7px; border-radius: 50%; background: var(--green); display: inline-block; }
+
+  main { flex: 1; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 16px; padding: 8px 16px 28px; }
+
+  /* ---- the phone ---- */
+  .phone {
+    width: 100%; max-width: 360px; height: 660px; max-height: calc(100vh - 150px); min-height: 560px;
+    border-radius: 42px; padding: 50px 26px 34px; color: var(--on-phone); position: relative; overflow: hidden;
+    background: radial-gradient(115% 55% at 50% 0%, #40345f 0%, var(--phone-2) 48%, var(--phone) 100%);
+    box-shadow: 0 32px 80px rgba(38, 26, 69, .28), inset 0 0 0 1px rgba(255,255,255,.09);
+    display: flex; flex-direction: column; align-items: center;
+  }
+  .phone::before { content: ""; position: absolute; top: 14px; left: 50%; transform: translateX(-50%); width: 104px; height: 26px; border-radius: 14px; background: #000; }
+  .carrier { position: absolute; top: 18px; inset-inline-start: 26px; font-size: 12px; color: var(--on-phone-muted); }
+  .secure { position: absolute; top: 18px; inset-inline-end: 26px; font-size: 12px; color: var(--on-phone-muted); display: flex; gap: 4px; align-items: center; }
+  .secure svg { width: 12px; height: 12px; }
+
+  .avatar-wrap { position: relative; margin-top: 30px; width: 124px; height: 124px; display: grid; place-items: center; }
+  .halo { position: absolute; inset: 0; border-radius: 50%; background: radial-gradient(circle, rgba(176,139,255,.72), rgba(119,92,224,0) 70%);
+          transform: scale(calc(1 + var(--lvl, 0) * .55)); opacity: calc(.15 + var(--lvl, 0) * .85); transition: transform .08s linear, opacity .08s linear; }
+  .pulse { position: absolute; inset: 0; border-radius: 50%; border: 2px solid rgba(176,139,255,.72); opacity: 0; }
+  .ringing .pulse { animation: pulse 1.6s ease-out infinite; }
+  .ringing .pulse.p2 { animation-delay: .8s; }
+  @keyframes pulse { 0% { transform: scale(1); opacity: .9; } 100% { transform: scale(1.8); opacity: 0; } }
+  .avatar { position: relative; width: 112px; height: 112px; border-radius: 50%; display: grid; place-items: center;
+            background: radial-gradient(circle at 32% 24%, #d2baff, #9878f0 48%, #694bd0 100%); box-shadow: inset 0 0 0 1px rgba(255,255,255,.28), 0 12px 34px rgba(116,83,220,.28); }
+  .avatar::after { content: ""; position: absolute; inset: 7px; border: 1px solid rgba(255,255,255,.22); border-radius: 50%; }
+  .avatar svg { width: 68px; height: 68px; filter: drop-shadow(0 3px 5px rgba(54,35,112,.22)); }
+
+  .name { margin: 20px 0 2px; font-size: 25px; font-weight: 600; text-align: center; }
+  .line { font-size: 14px; color: var(--on-phone-muted); }
+  .state { margin-top: 12px; font-size: 16px; color: var(--on-phone-muted); min-height: 24px; text-align: center; font-variant-numeric: tabular-nums; }
+  .state.live { color: var(--on-phone); letter-spacing: .5px; }
+  .state.err { color: #ff9a9d; }
+
+  /* who is talking */
+  .talk { margin-top: 10px; height: 30px; display: flex; align-items: center; gap: 10px; font-size: 13px; color: var(--on-phone-muted); }
+  .talk[hidden] { display: none; }
+  .bars { display: flex; align-items: center; gap: 3px; height: 22px; }
+  .bars span { width: 4px; border-radius: 2px; background: var(--brand-2); height: 4px; transition: height .08s linear; }
+  .talk.you .bars span { background: var(--green); }
+
+  .spacer { flex: 1; min-height: 18px; }
+  .controls {
+  display: grid;
+  grid-template-columns: 70px;
+  justify-content: center;
+}
+  .ctl { display: flex; flex-direction: column; align-items: center; gap: 7px; font-size: 12px; color: var(--on-phone-muted); }
+  .round { width: 70px; height: 70px; border-radius: 50%; border: 0; display: grid; place-items: center; cursor: pointer;
+           background: var(--btn); color: var(--on-phone); transition: background .15s, color .15s, transform .1s; position: relative; }
+  .round:hover:not(:disabled) { background: var(--btn-hover); }
+  .round:active:not(:disabled) { transform: scale(.94); }
+  .round:disabled { opacity: .32; cursor: default; }
+  .round.on { background: var(--on-phone); color: var(--phone); }
+  .round svg { width: 28px; height: 28px; }
+  .round:focus-visible { outline: 3px solid #c7b2ff; outline-offset: 3px; }
+  .mic-meter { position: absolute; inset: 3px; border-radius: 50%; border: 3px solid var(--green); opacity: var(--mic, 0); transition: opacity .08s linear; pointer-events: none; }
+  .main-btn { margin-top: 28px; display: flex; justify-content: center; }
+  .main-btn .round { width: 76px; height: 76px; }
+  .round.green { background: linear-gradient(145deg, #3bd39a, #20a96f); color: #fff; box-shadow: 0 8px 24px rgba(49,189,131,.3); } .round.green:hover:not(:disabled) { background: #25a974; }
+  .round.red { background: linear-gradient(145deg, #ff7185, #e84965); color: #fff; box-shadow: 0 8px 24px rgba(241,91,114,.28); } .round.red:hover:not(:disabled) { background: #d9445c; }
+  .hidden { display: none !important; }
+  .hint-call { margin-top: 12px; font-size: 13px; color: var(--on-phone-muted); }
+
+  /* ---- test data ---- */
+  details { width: 100%; max-width: 360px; background: var(--card); border: 1px solid var(--line); border-radius: 14px; padding: 10px 16px; font-size: 13px; color: var(--muted); line-height: 1.9; }
+  summary { cursor: pointer; color: var(--ink); font-weight: 600; }
+  .accts { display: grid; grid-template-columns: 1fr auto; gap: 2px 12px; margin-top: 6px; }
+  code { direction: ltr; unicode-bidi: isolate; font-family: Consolas, monospace; background: var(--page); color: var(--ink); padding: 0 6px; border-radius: 4px; }
+  footer { text-align: center; font-size: 12px; color: var(--muted); padding: 0 16px 16px; }
+  @media (prefers-reduced-motion: reduce) { .ringing .pulse { animation: none; } .halo, .bars span { transition: none; } }
+</style>
+</head>
+<body>
+
+<header class="top">
+  <div class="brand">
+    <svg viewBox="0 0 64 64" aria-hidden="true">
+      <circle cx="32" cy="32" r="13" fill="#775ce0"/>
+      <ellipse cx="32" cy="32" rx="28" ry="10.5"
+        fill="none" stroke="#b08bff" stroke-width="4"
+        transform="rotate(-25 32 32)"/>
+      <circle cx="55" cy="20" r="4" fill="#b08bff"/>
+    </svg>
+    <div>
+      Orbita Connect
+      <small>Customer Support</small>
+    </div>
+  </div>
+</header>
+
+<main>
+  <section class="phone" aria-label="Customer Support Call">
+    <span class="carrier">Orbita</span>
+    <span class="secure" title="Secure Call">
+      <svg viewBox="0 0 24 24" fill="currentColor">
+        <path d="M12 2a5 5 0 0 0-5 5v3H6a2 2 0 0 0-2 2v8a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-8a2 2 0 0 0-2-2h-1V7a5 5 0 0 0-5-5zm-3 8V7a3 3 0 0 1 6 0v3z"/>
+      </svg>
+    </span>
+    <div class="avatar-wrap" id="avatar">
+      <div class="halo" id="halo"></div>
+      <span class="pulse"></span><span class="pulse p2"></span>
+      <div class="avatar" aria-hidden="true">
+        <svg viewBox="0 0 64 64" aria-label="AI Assistant"><path d="M32 10v5" stroke="#fff" stroke-width="3" stroke-linecap="round"/><circle cx="32" cy="8" r="3" fill="#fff"/><rect x="13" y="17" width="38" height="34" rx="14" fill="#fff"/><path d="M13 30H9v9h5M51 30h4v9h-5" fill="#fff"/><circle cx="25" cy="33" r="3" fill="#765bdc"/><circle cx="39" cy="33" r="3" fill="#765bdc"/><path d="M25 41q7 6 14 0" fill="none" stroke="#765bdc" stroke-width="2.5" stroke-linecap="round"/><circle cx="32" cy="55" r="2" fill="#e2d5ff"/></svg>
+      </div>
+    </div>
+    <div class="name">Orbita Customer Support</div>
+    <div class="line">AI Assistant</div>
+<div class="state" id="state" aria-live="polite">Ready to connect</div>
+    <div class="talk" id="talk" hidden><div class="bars" id="bars"><span></span><span></span><span></span><span></span><span></span></div><span id="talk-label"></span></div>
+
+    <div class="spacer"></div>
+
+    <div class="controls hidden" id="controls">
+      <div class="ctl">
+        <button class="round" id="mute" aria-label="Mute Microphone" aria-pressed="false">
+          <span class="mic-meter" id="mic-meter"></span>
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor"
+            stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <g id="mic-on">
+              <rect x="9" y="2" width="6" height="12" rx="3"/>
+              <path d="M5 10v1a7 7 0 0 0 14 0v-1M12 18v4M8 22h8"/>
+            </g>
+            <g id="mic-off" class="hidden">
+              <path d="M2 2l20 20M9 9v2a3 3 0 0 0 5.1 2.1M15 9.3V5a3 3 0 0 0-5.9-.6M17 16.9A7 7 0 0 1 5 11v-1M19 10v1a7 7 0 0 1-.1 1.2M12 18v4M8 22h8"/>
+            </g>
+          </svg>
+        </button>
+        <span id="mute-label">Mute</span>
+      </div>
+    </div>
+
+    <div class="main-btn">
+      <button class="round green" id="call" aria-label="Start Call">
+        <svg viewBox="0 0 24 24" fill="currentColor"><path d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25 11.4 11.4 0 0 0 3.6.57 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.57 3.57a1 1 0 0 1-.25 1z"/></svg>
+      </button>
+      <button class="round red hidden" id="hang" aria-label="End Call">
+        <svg viewBox="0 0 24 24" fill="currentColor" style="transform: rotate(135deg)"><path d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25 11.4 11.4 0 0 0 3.6.57 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.57 3.57a1 1 0 0 1-.25 1z"/></svg>
+      </button>
+    </div>
+    <div class="hint-call" id="hint-call">Press the button to start your call</div>
+  </section>
+
+
+</main>
+
+
+<script src="/dev/webcall/calling.js"></script>
+<script>
+  const $ = (id) => document.getElementById(id);
+  const labels = {
+    Connecting: "Connecting...",
+    Ringing: "Ringing...",
+    EarlyMedia: "Ringing...",
+    Disconnecting: "Ending call...",
+    Disconnected: "Call ended",
+    LocalHold: "On Hold",
+    RemoteHold: "On Hold" };
+
+  let timer = null, startedAt = 0, meterLoop = null, muted = false, quietFrames = 0;
+
+  function setState(text, kind) { const el = $("state"); el.textContent = text; el.className = "state" + (kind ? " " + kind : ""); }
+  function ringing(on) { $("avatar").classList.toggle("ringing", on); }
+  function inCall(on) {
+    $("call").classList.toggle("hidden", on); $("hang").classList.toggle("hidden", !on);
+    $("controls").classList.toggle("hidden", !on); $("hint-call").classList.toggle("hidden", on);
+  }
+  function setMuted(m) {
+    muted = m;
+    $("mute").classList.toggle("on", m); $("mute").setAttribute("aria-pressed", String(m));
+    $("mic-on").classList.toggle("hidden", m); $("mic-off").classList.toggle("hidden", !m);
+    $("mute-label").textContent = m ? "Unmute" : "Mute";
+  }
+  function startTimer() {
+    startedAt = Date.now(); clearInterval(timer);
+    const tick = () => {
+      const s = Math.floor((Date.now() - startedAt) / 1000);
+      setState(String(Math.floor(s / 60)).padStart(2, "0") + ":" + String(s % 60).padStart(2, "0"), "live");
+    };
+    tick(); timer = setInterval(tick, 1000);
+  }
+
+  // Who is speaking: the agent (teal halo + bars) or the caller (green). Silent when levels are unavailable.
+  function startMeters() {
+    const bars = [...$("bars").children], talk = $("talk"), shape = [0.55, 0.85, 1, 0.8, 0.5];
+    const step = () => {
+      const lv = (window.OrbitaWebCall.levels && window.OrbitaWebCall.levels()) || {};
+      const agent = lv.agent || 0, caller = muted ? 0 : (lv.caller || 0);
+      $("halo").style.setProperty("--lvl", agent.toFixed(3));
+      $("mic-meter").style.setProperty("--mic", Math.min(1, caller * 1.6).toFixed(3));
+      const who = agent > 0.06 ? "agent" : caller > 0.08 ? "you" : null;
+      quietFrames = who ? 0 : quietFrames + 1;
+      if (who) {
+        const v = who === "agent" ? agent : caller;
+        talk.hidden = false; talk.classList.toggle("you", who === "you");
+        $("talk-label").textContent = who === "agent"
+          ? "AI Assistant is speaking"
+          : "You're speaking";
+        bars.forEach((b, i) => { b.style.height = Math.max(4, Math.min(22, 4 + v * 40 * shape[i])) + "px"; });
+      } else if (quietFrames > 20) {
+        talk.hidden = true;
+      }
+      meterLoop = requestAnimationFrame(step);
+    };
+    meterLoop = requestAnimationFrame(step);
+  }
+  function stopMeters() { cancelAnimationFrame(meterLoop); meterLoop = null; $("talk").hidden = true; $("halo").style.setProperty("--lvl", 0); $("mic-meter").style.setProperty("--mic", 0); }
+
+  function idle(text, kind) {
+    clearInterval(timer); timer = null; stopMeters(); ringing(false); inCall(false); setMuted(false);
+    $("call").disabled = false; setState(text || "Ready to connect", kind);
+  }
+
+  $("call").onclick = async () => {
+    $("call").disabled = true; inCall(true); ringing(true); setState(labels.Connecting);
+    try {
+      const r = await fetch("/dev/webcall/session", { method: "POST" });
+      if (!r.ok) { const e = await r.json().catch(() => ({})); throw new Error(e.detail || ("HTTP " + r.status)); }
+      const session = await r.json();
+      await window.OrbitaWebCall.start(session, (state, reason) => {
+        if (state === "Connected") { ringing(false); startTimer(); if (!meterLoop) startMeters(); }
+        else if (state === "Disconnected") {
+          const failed = reason && reason.code >= 400;
+          idle(labels[state] + (failed ? " (" + reason.code + "/" + reason.subCode + ")" : ""), failed ? "err" : "");
+        } else if (!timer) { setState(labels[state] || state); }
+      });
+    } catch (err) {
+      idle("Connection failed: " + err.message, "err");
+    }
+  };
+  $("hang").onclick = async () => { setState(labels.Disconnecting); await window.OrbitaWebCall.hangUp(); idle(labels.Disconnected); };
+  $("mute").onclick = async () => setMuted(await window.OrbitaWebCall.toggleMute());
+</script>
+</body>
+</html>

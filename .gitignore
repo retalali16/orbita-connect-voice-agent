@@ -1,0 +1,65 @@
+
+# Python
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+
+# Environment variables and secrets
+.env
+.env.*
+!.env.example
+!.env.local.example
+
+# Azure Functions local configuration
+functions/local.settings.json
+functions/local.settings.*.json
+!functions/local.settings.json.example
+!functions/local.settings.azure.example.json
+
+# Databases and local data
+*.db
+*.sqlite
+*.sqlite3
+
+# Logs and generated archives
+logs/
+logs*/
+*.log
+*.zip
+
+# Node.js
+node_modules/
+tools/webcall/node_modules/
+
+# Audio experiments
+voice_samples/
+
+# Generated reports
+performance-report.json
+health.json
+
+# OS and IDE
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+# Local environment and secrets
+# Python environments and caches
+# Local databases and runtime files
+# Generated and local dependencies
+
+# Excluded local or reference files
+.dockerignore.bak
+ACS_Call_Automation_Full.pdf
+Project_Report.pdf
+appsettings.json
+
+# Filled-in Bicep parameter files (real resource names) stay local
+infra/bicep/main.parameters.*.json
+!infra/bicep/main.parameters*.example.json

@@ -1,0 +1,78 @@
+{"id": "q01", "type": "exact_keyword", "lang": "en", "query": "early termination fee", "relevant": {"POL-CAN-002": 2, "POL-CAN-001": 1}}
+{"id": "q02", "type": "exact_keyword", "lang": "en", "query": "reconnection fee after suspension", "relevant": {"POL-BIL-002": 2, "POL-PRC-002": 2}}
+{"id": "q03", "type": "exact_keyword", "lang": "en", "query": "Home 250 package price", "relevant": {"POL-PKG-001": 2}}
+{"id": "q04", "type": "exact_keyword", "lang": "en", "query": "restocking fee for opened devices", "relevant": {"POL-DEV-002": 2, "POL-DEV-001": 1}}
+{"id": "q05", "type": "exact_keyword", "lang": "en", "query": "eSIM conversion fee", "relevant": {"POL-ACC-001": 2, "POL-PRC-002": 2}}
+{"id": "q06", "type": "exact_keyword", "lang": "en", "query": "ARN refund reference number", "relevant": {"POL-REF-003": 2}}
+{"id": "q07", "type": "policy_id", "lang": "en", "query": "What does POL-OUT-002 say?", "relevant": {"POL-OUT-002": 2}}
+{"id": "q08", "type": "policy_id", "lang": "en", "query": "POL-RTR-002 router fee", "relevant": {"POL-RTR-002": 2}}
+{"id": "q09", "type": "policy_id", "lang": "ar", "query": "إيه اللي مكتوب في سياسة POL-CAN-003؟", "relevant": {"POL-CAN-003": 2}}
+{"id": "q10", "type": "policy_id", "lang": "en", "query": "POL-TEC-002", "relevant": {"POL-TEC-002": 2}}
+{"id": "q11", "type": "paraphrase", "lang": "en", "query": "the web has been dead at home since this morning", "relevant": {"POL-OUT-001": 2, "POL-TEC-001": 1}}
+{"id": "q12", "type": "paraphrase", "lang": "en", "query": "I ran out of gigabytes before the month ended", "relevant": {"POL-PKG-001": 2, "POL-PRC-003": 2, "POL-SUB-001": 1}}
+{"id": "q13", "type": "paraphrase", "lang": "en", "query": "you took money from my card two times for one bill", "relevant": {"POL-REX-001": 2, "POL-PAY-002": 1}}
+{"id": "q14", "type": "paraphrase", "lang": "en", "query": "I'm relocating to another flat, can my connection come with me", "relevant": {"POL-MOV-001": 2}}
+{"id": "q15", "type": "paraphrase", "lang": "en", "query": "my connection is much slower than what I pay for", "relevant": {"POL-TEC-002": 2}}
+{"id": "q16", "type": "paraphrase", "lang": "en", "query": "the box that gives me wifi keeps rebooting", "relevant": {"POL-RTR-001": 2, "POL-TEC-001": 1}}
+{"id": "q17", "type": "paraphrase", "lang": "en", "query": "someone stole my phone chip, what now", "relevant": {"POL-ACC-001": 2}}
+{"id": "q18", "type": "paraphrase", "lang": "en", "query": "I want to put the line in my sister's name", "relevant": {"POL-ACC-002": 2}}
+{"id": "q19", "type": "numeric_condition", "lang": "en", "query": "how much compensation for a 30 hour outage", "relevant": {"POL-OUT-002": 2}}
+{"id": "q20", "type": "numeric_condition", "lang": "en", "query": "what do I pay if 4 months are left on my contract", "relevant": {"POL-CAN-002": 2}}
+{"id": "q21", "type": "numeric_condition", "lang": "en", "query": "what speed do I get after the quota ends", "relevant": {"POL-PKG-001": 2}}
+{"id": "q22", "type": "numeric_condition", "lang": "en", "query": "on which day is the account suspended for an unpaid bill", "relevant": {"POL-BIL-002": 2}}
+{"id": "q23", "type": "numeric_condition", "lang": "en", "query": "fee for rescheduling the technician 10 hours before", "relevant": {"POL-APT-002": 2}}
+{"id": "q24", "type": "numeric_condition", "lang": "en", "query": "how many days do I have to return the router after cancelling", "relevant": {"POL-RTR-002": 2}}
+{"id": "q25", "type": "numeric_condition", "lang": "en", "query": "how long do I have to dispute an invoice", "relevant": {"POL-BIL-003": 2}}
+{"id": "q26", "type": "numeric_condition", "lang": "en", "query": "is delivery free for a 1,200 pound accessory order", "relevant": {"POL-DLV-001": 2}}
+{"id": "q27", "type": "egyptian_arabic", "lang": "ar", "query": "النت قاطع من امبارح، هتعوضوني؟", "relevant": {"POL-OUT-002": 2, "POL-OUT-001": 1}}
+{"id": "q28", "type": "mixed", "lang": "mixed", "query": "عايزة أعمل refund للموبايل اللي رجعته، إيه الإجراءات؟", "relevant": {"POL-REF-001": 2, "POL-DEV-001": 1}}
+{"id": "q29", "type": "egyptian_arabic", "lang": "ar", "query": "ممكن ألغي الطلب بعد ما اتأكد؟", "relevant": {"POL-CAN-004": 2}}
+{"id": "q30", "type": "egyptian_arabic", "lang": "ar", "query": "هل في رسوم على إلغاء الخدمة؟", "relevant": {"POL-CAN-001": 2, "POL-CAN-002": 2}}
+{"id": "q31", "type": "egyptian_arabic", "lang": "ar", "query": "عايز أغير الباقة لباقة أعلى، هيتحسب إزاي؟", "relevant": {"POL-SUB-002": 2}}
+{"id": "q32", "type": "egyptian_arabic", "lang": "ar", "query": "الباقة خلصت والنت بقى بطيء أوي", "relevant": {"POL-PKG-001": 2, "POL-PRC-003": 1, "POL-SUB-001": 1}}
+{"id": "q33", "type": "egyptian_arabic", "lang": "ar", "query": "اتخصم مني مرتين على نفس الفاتورة", "relevant": {"POL-REX-001": 2}}
+{"id": "q34", "type": "egyptian_arabic", "lang": "ar", "query": "الخط اتقفل عشان ما دفعتش، يرجع إمتى؟", "relevant": {"POL-BIL-002": 2}}
+{"id": "q35", "type": "egyptian_arabic", "lang": "ar", "query": "لمبة الراوتر حمرا ومفيش نت", "relevant": {"POL-TEC-001": 2, "POL-OUT-001": 1}}
+{"id": "q36", "type": "egyptian_arabic", "lang": "ar", "query": "الفني ما جاش في المعاد، هتعوضوني بإيه؟", "relevant": {"POL-APT-002": 2}}
+{"id": "q37", "type": "egyptian_arabic", "lang": "ar", "query": "أنا مشترك 50 ميجا والسرعة 10 بس", "relevant": {"POL-TEC-002": 2}}
+{"id": "q38", "type": "egyptian_arabic", "lang": "ar", "query": "زيارة الفني عليها فلوس؟", "relevant": {"POL-TEC-003": 2}}
+{"id": "q39", "type": "egyptian_arabic", "lang": "ar", "query": "الموبايل الجديد عطل بعد أربع أيام", "relevant": {"POL-WAR-002": 2}}
+{"id": "q40", "type": "egyptian_arabic", "lang": "ar", "query": "لازم أرجع الراوتر لما ألغي؟", "relevant": {"POL-RTR-002": 2}}
+{"id": "q41", "type": "egyptian_arabic", "lang": "ar", "query": "اشتركت من أسبوع وعايز ألغي، هسترد فلوسي؟", "relevant": {"POL-CAN-003": 2}}
+{"id": "q42", "type": "egyptian_arabic", "lang": "ar", "query": "الفاتورة فيها مبلغ مش فاهمه", "relevant": {"POL-BIL-003": 2, "POL-BIL-001": 1}}
+{"id": "q43", "type": "msa_arabic", "lang": "ar", "query": "ما هي رسوم التأخير في سداد الفاتورة؟", "relevant": {"POL-BIL-002": 2}}
+{"id": "q44", "type": "msa_arabic", "lang": "ar", "query": "كم يستغرق استرداد المبلغ إلى البطاقة الائتمانية؟", "relevant": {"POL-REF-001": 2}}
+{"id": "q45", "type": "msa_arabic", "lang": "ar", "query": "هل يمكن نقل خدمة الإنترنت إلى عنوان جديد؟", "relevant": {"POL-MOV-001": 2}}
+{"id": "q46", "type": "msa_arabic", "lang": "ar", "query": "ما مدة الاحتفاظ بتسجيلات المكالمات؟", "relevant": {"POL-PRV-001": 2}}
+{"id": "q47", "type": "msa_arabic", "lang": "ar", "query": "ما مدة ضمان الهواتف المحمولة؟", "relevant": {"POL-WAR-001": 2}}
+{"id": "q48", "type": "mixed", "lang": "mixed", "query": "الـ router بيفصل كل شوية، هتغيروه؟", "relevant": {"POL-RTR-001": 2}}
+{"id": "q49", "type": "mixed", "lang": "mixed", "query": "عايز أعمل upgrade لـ Home 400", "relevant": {"POL-SUB-002": 2, "POL-PKG-001": 1}}
+{"id": "q50", "type": "mixed", "lang": "mixed", "query": "الـ add-on بتاع 25 جيجا بكام؟", "relevant": {"POL-PRC-003": 2}}
+{"id": "q51", "type": "mixed", "lang": "mixed", "query": "الـ auto-pay بيسحب إمتى؟", "relevant": {"POL-PAY-003": 2}}
+{"id": "q52", "type": "mixed", "lang": "mixed", "query": "الـ delivery fee كام لو الطلب أقل من 1500؟", "relevant": {"POL-DLV-001": 2}}
+{"id": "q53", "type": "mixed", "lang": "mixed", "query": "ممكن أقسط الـ laptop؟", "relevant": {"POL-PAY-004": 2}}
+{"id": "q54", "type": "ar_to_en", "lang": "ar", "query": "الشبكة واقعة في المنطقة كلها", "relevant": {"POL-OUT-001": 2}}
+{"id": "q55", "type": "ar_to_en", "lang": "ar", "query": "عايز أنزل لباقة أرخص من الشهر الجاي", "relevant": {"POL-SUB-002": 2}}
+{"id": "q56", "type": "ar_to_en", "lang": "ar", "query": "والدي اتوفى وعايزين نقفل الخط", "relevant": {"POL-REX-003": 2}}
+{"id": "q57", "type": "en_to_ar", "lang": "en", "query": "How much compensation do I get for an outage?", "relevant": {"POL-OUT-002": 2}, "document_id": "synthetic-policy-kb-ar"}
+{"id": "q58", "type": "en_to_ar", "lang": "en", "query": "What is the early termination fee?", "relevant": {"POL-CAN-002": 2}, "document_id": "synthetic-policy-kb-ar"}
+{"id": "q59", "type": "en_to_ar", "lang": "en", "query": "When is the line suspended if I don't pay?", "relevant": {"POL-BIL-002": 2}, "document_id": "synthetic-policy-kb-ar"}
+{"id": "q60", "type": "en_to_ar", "lang": "en", "query": "How much is the Home 400 package?", "relevant": {"POL-PKG-001": 2}, "document_id": "synthetic-policy-kb-ar"}
+{"id": "q61", "type": "en_to_ar", "lang": "en", "query": "slow speed complaint conditions", "relevant": {"POL-TEC-002": 2}, "document_id": "synthetic-policy-kb-ar"}
+{"id": "q62", "type": "ambiguous", "lang": "en", "query": "how much does it cost?", "relevant": {"POL-PKG-001": 1, "POL-PKG-002": 1, "POL-PRC-002": 1}}
+{"id": "q63", "type": "ambiguous", "lang": "ar", "query": "عايز ألغي", "relevant": {"POL-CAN-001": 1, "POL-CAN-004": 1, "POL-APT-002": 1, "POL-CAN-003": 1}}
+{"id": "q64", "type": "ambiguous", "lang": "en", "query": "what is the fee?", "relevant": {"POL-PRC-002": 1, "POL-BIL-002": 1, "POL-CAN-002": 1, "POL-DEV-002": 1}}
+{"id": "q65", "type": "not_covered", "lang": "en", "query": "how much is roaming in Saudi Arabia", "relevant": {"POL-FAQ-002": 2, "POL-PKG-002": 1}, "answerable": false}
+{"id": "q66", "type": "not_covered", "lang": "ar", "query": "عندكم باقات للشركات؟", "relevant": {"POL-FAQ-002": 2}, "answerable": false}
+{"id": "q67", "type": "not_covered", "lang": "en", "query": "what is the interest rate for 12 month installments", "relevant": {"POL-PAY-004": 2, "POL-FAQ-002": 2}, "answerable": false}
+{"id": "q68", "type": "not_covered", "lang": "ar", "query": "الفايبر هيوصل منطقتنا إمتى؟", "relevant": {"POL-PKG-004": 2, "POL-GEN-003": 1}, "answerable": false}
+{"id": "q69", "type": "not_covered", "lang": "en", "query": "how much does it cost to repair my phone after the warranty", "relevant": {"POL-WAR-003": 2, "POL-FAQ-002": 2}, "answerable": false}
+{"id": "q70", "type": "out_of_domain", "lang": "en", "query": "what's the weather in Cairo tomorrow", "relevant": {}, "answerable": false}
+{"id": "q71", "type": "out_of_domain", "lang": "ar", "query": "إزاي أعمل كيكة شوكولاتة؟", "relevant": {}, "answerable": false}
+{"id": "q72", "type": "out_of_domain", "lang": "en", "query": "who won the football match yesterday", "relevant": {}, "answerable": false}
+{"id": "q73", "type": "orthographic_variant", "lang": "ar", "query": "ايه شروط استرجاع الفلوس", "relevant": {"POL-REF-001": 2, "POL-DEV-001": 1}}
+{"id": "q74", "type": "orthographic_variant", "lang": "ar", "query": "هل فى رسوم على الغاء الخدمه", "relevant": {"POL-CAN-001": 2, "POL-CAN-002": 2}}
+{"id": "q75", "type": "orthographic_variant", "lang": "ar", "query": "إِلْغَاءُ الطَّلَبِ بَعْدَ التَّأْكِيدِ", "relevant": {"POL-CAN-004": 2}}
+{"id": "q76", "type": "orthographic_variant", "lang": "ar", "query": "غرامة التاخير فى سداد الفاتوره كام", "relevant": {"POL-BIL-002": 2}}
+{"id": "q77", "type": "orthographic_variant", "lang": "ar", "query": "التعويض عن انقطاع الخدمة ٢٤ ساعه", "relevant": {"POL-OUT-002": 2}}
+{"id": "q78", "type": "orthographic_variant", "lang": "ar", "query": "رسوم تغيير الشريحه ٣٠ جنيه؟", "relevant": {"POL-ACC-001": 2, "POL-PRC-002": 2}}

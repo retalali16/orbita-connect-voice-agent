@@ -1,0 +1,2089 @@
+# Orbita Connect — Customer Policy Knowledge Base (Synthetic Demo)
+
+SYNTHETIC DEMO POLICY DATA — NOT REAL COMPANY POLICY.
+
+Test data for the AI Voice Call Center retrieval-augmented generation (RAG) pipeline. Orbita Connect is a fictional telecom operator that sells home internet, postpaid mobile lines and devices. Every company name, rule, price, time limit and identifier in this document is invented. It must never be presented to real customers as an actual company policy.
+
+Document ID: synthetic-policy-kb. Version 2.0.0. Effective date 2026-01-15.
+
+## Conventions used in this document
+
+- Business days are Sunday to Thursday, excluding official public holidays in Egypt. Calendar days include every day.
+- All amounts are in Egyptian pounds (EGP) and include VAT.
+- A billing cycle is one calendar month. The invoice is issued on the 1st day of the month and is due by the 15th day.
+- Home internet packages are monthly packages with a data quota and a maximum speed (POL-PKG-001).
+- Device order statuses (Placed, Confirmed, Packed, Shipped, Out for delivery, Delivered, Cancelled) are defined in POL-GEN-002.
+- Every fee in this document is listed once in the fee table POL-PRC-002; other policies refer to the same amounts.
+- When two policies apply to the same case, the more specific policy wins; each policy lists its related policies and explains the interaction.
+- The AI phone assistant may only state what this document says. Anything not written here must be confirmed by a human colleague.
+
+## 1. General Customer Service Policies
+
+How Orbita Connect serves customers, shared definitions, and the information the assistant must not provide.
+
+### 1.1 POL-GEN-001 — Customer Service Standards and Channels
+
+Policy ID: POL-GEN-001. Version 1.1. Effective date 2026-01-15. Related policies: POL-ESC-001, POL-IDV-001, POL-OUT-001.
+
+Scope: All contacts by phone, the Orbita Connect app, stores and email.
+
+Eligibility conditions:
+- Every customer and every caller.
+
+Required customer information:
+- None for general questions.
+- Account or order questions require identity verification under POL-IDV-001.
+
+Steps and procedure:
+- The AI phone assistant answers 24 hours a day, 7 days a week, in Arabic and English.
+- Human colleagues are available from 09:00 to 22:00 every day.
+- Every reported problem receives a ticket number that the customer can quote later.
+- Stores are open from 10:00 to 22:00, Saturday to Thursday.
+
+Time limits:
+- Callback requests made outside 09:00-22:00 are returned within 4 business hours after opening.
+
+Fees and financial conditions:
+- Calling customer service is free of charge.
+
+Exceptions:
+- During a declared major outage (POL-OUT-001) waiting times can be longer.
+
+Escalation conditions:
+- A caller may ask for a human colleague at any time (POL-ESC-001).
+
+Example customer questions (English):
+- What are your customer service hours?
+- Can I talk to a real person at night?
+
+Example customer questions (Egyptian Arabic):
+- خدمة العملاء شغالة لحد الساعة كام؟
+- ينفع أكلم حد من خدمة العملاء بالليل؟
+
+### 1.2 POL-GEN-002 — Definitions: Billing Cycle, Account Status and Order Status
+
+Policy ID: POL-GEN-002. Version 1.0. Effective date 2026-01-15. Related policies: POL-BIL-002, POL-CAN-004, POL-DEV-001.
+
+Scope: Shared definitions used by every other policy.
+
+Eligibility conditions:
+- Applies to every account and order.
+
+Required customer information:
+- Account number (format OC-ACC- followed by 7 digits) or order number (format OC-ORD- followed by 6 digits).
+
+Steps and procedure:
+- Active: the service works normally.
+- Suspended: outgoing service and internet are blocked because of an unpaid invoice (POL-BIL-002).
+- Disconnected: the contract was terminated after 60 days of non-payment.
+- Device order statuses: Placed, Confirmed, Packed, Shipped, Out for delivery, Delivered, Cancelled. An order can be changed or cancelled free of charge until it is Shipped (POL-CAN-004).
+
+Time limits:
+- Return and warranty periods of devices start on the date the order status became Delivered.
+
+Example customer questions (English):
+- What does Suspended mean on my account?
+- My order says Packed, has it shipped?
+
+Example customer questions (Egyptian Arabic):
+- يعني إيه الخط موقوف؟
+- الطلب مكتوب عليه Packed، كده اتشحن ولا لسه؟
+
+### 1.3 POL-GEN-003 — Information the Assistant Cannot Provide
+
+Policy ID: POL-GEN-003. Version 1.0. Effective date 2026-01-15. Related policies: POL-ESC-001, POL-PAY-004, POL-WAR-003, POL-REX-004, POL-FAQ-002.
+
+Scope: The AI phone assistant and all knowledge-base answers.
+
+Eligibility conditions:
+- Applies to every conversation.
+
+Steps and procedure:
+- Do not announce future offers, price changes or network expansion dates.
+- Do not quote competitor prices or promise to match them.
+- Do not quote installment interest or fees; they are set by the installment partner (POL-PAY-004).
+- Do not quote out-of-warranty repair prices; the service centre quotes them after inspection (POL-WAR-003).
+- Do not grant goodwill credit; only human colleagues may do so (POL-REX-004).
+- When a question is not covered by this knowledge base, say that the information cannot be confirmed and offer a human colleague.
+
+Escalation conditions:
+- Two policy questions in one call that the knowledge base cannot answer lead to a transfer (POL-ESC-001).
+
+Example customer questions (English):
+- When will you have a new offer?
+- Will you match another operator's price?
+
+Example customer questions (Egyptian Arabic):
+- إمتى هيبقى فيه عرض جديد؟
+- لو شركة تانية أرخص هتنزلولي السعر؟
+
+## 2. Products and Services
+
+Home internet packages, postpaid mobile lines, devices and coverage.
+
+### 2.1 POL-PKG-001 — Home Internet Packages
+
+Policy ID: POL-PKG-001. Version 2.0. Effective date 2026-01-15. Related policies: POL-PRC-002, POL-PRC-003, POL-SUB-001, POL-SUB-002, POL-PKG-004.
+
+Scope: Home internet subscriptions.
+
+Eligibility conditions:
+- Addresses covered by the Orbita Connect home internet network (POL-PKG-004).
+
+Required customer information:
+- Installation address.
+
+Steps and procedure:
+- Home 140: 140 GB per month, speed up to 30 Mbps, EGP 260 per month.
+- Home 250: 250 GB per month, speed up to 50 Mbps, EGP 420 per month.
+- Home 400: 400 GB per month, speed up to 70 Mbps, EGP 610 per month.
+- When the monthly quota is used up, the speed is reduced to 256 Kbps until the quota is renewed (POL-SUB-001) or an add-on is bought (POL-PRC-003).
+- Unused quota does not roll over to the next billing cycle.
+
+Time limits:
+- The quota resets on the 1st day of each billing cycle.
+
+Fees and financial conditions:
+- Prices per month as listed above; one-time fees in POL-PRC-002.
+
+Example customer questions (English):
+- What internet packages do you have?
+- How much is the 250 GB package?
+
+Example customer questions (Egyptian Arabic):
+- إيه باقات النت المنزلي عندكم؟
+- باقة الـ 250 جيجا بكام؟
+
+### 2.2 POL-PKG-002 — Postpaid Mobile Plans
+
+Policy ID: POL-PKG-002. Version 1.2. Effective date 2026-01-15. Related policies: POL-PRC-003, POL-SUB-002, POL-PAY-004, POL-FAQ-002.
+
+Scope: Orbita Connect postpaid mobile lines.
+
+Eligibility conditions:
+- Customers 18 years or older with a valid national ID.
+
+Required customer information:
+- National ID at activation.
+
+Steps and procedure:
+- Line 150: EGP 150 per month, 5 GB mobile data, 500 minutes.
+- Line 300: EGP 300 per month, 15 GB mobile data, 1,500 minutes.
+- Line 500: EGP 500 per month, 35 GB mobile data, unlimited minutes to Orbita Connect numbers and 3,000 minutes to other networks.
+- When the mobile data of the plan is used up, mobile data stops until a mobile add-on is bought (POL-PRC-003) or the next billing cycle starts.
+
+Time limits:
+- Minutes and data reset on the 1st day of each billing cycle.
+
+Fees and financial conditions:
+- Monthly prices as listed above.
+
+Exceptions:
+- International roaming prices are not part of this knowledge base (POL-FAQ-002).
+
+Required supporting documents:
+- National ID.
+
+Example customer questions (English):
+- What does Line 300 include?
+- Which mobile plan has unlimited minutes?
+
+Example customer questions (Egyptian Arabic):
+- خط الـ 300 فيه كام دقيقة؟
+- أنهي خط فيه دقايق مفتوحة؟
+
+### 2.3 POL-PKG-003 — Devices and Accessories Sold
+
+Policy ID: POL-PKG-003. Version 1.0. Effective date 2026-01-15. Related policies: POL-DLV-001, POL-PAY-004, POL-RTR-001, POL-WAR-001.
+
+Scope: Devices sold online and in Orbita Connect stores.
+
+Eligibility conditions:
+- Delivery addresses in Egypt only (POL-DLV-001).
+
+Steps and procedure:
+- Product families: smartphones, laptops, tablets, routers and accessories (chargers, cables, headphones, cases).
+- Devices can be bought alone or with a postpaid line (bundle, POL-PAY-004).
+- Routers bought separately are customer-owned devices; routers provided with a home internet contract stay the property of Orbita Connect (POL-RTR-001).
+
+Fees and financial conditions:
+- Delivery fees are in POL-DLV-001.
+
+Exceptions:
+- Orbita Connect does not sell used devices.
+
+Example customer questions (English):
+- Do you sell laptops?
+- Can I buy a phone with a line?
+
+Example customer questions (Egyptian Arabic):
+- بتبيعوا لابتوبات؟
+- ينفع أشتري موبايل مع خط؟
+
+### 2.4 POL-PKG-004 — Home Internet Coverage
+
+Policy ID: POL-PKG-004. Version 1.0. Effective date 2026-01-15. Related policies: POL-INS-001, POL-MOV-001, POL-GEN-003.
+
+Scope: Checking whether an address can get home internet.
+
+Eligibility conditions:
+- Any address in Egypt.
+
+Required customer information:
+- Full address including district and building number.
+
+Steps and procedure:
+- Coverage is checked in the app or by customer service with the full address.
+- If the address is covered, installation is booked under POL-INS-001.
+- If the address is not covered, the customer can register interest; Orbita Connect sends an SMS if coverage becomes available.
+
+Fees and financial conditions:
+- Coverage checks are free.
+
+Exceptions:
+- Dates of future network expansion are not published and must not be promised (POL-GEN-003).
+
+Example customer questions (English):
+- Is your internet available in my area?
+- When will you cover my district?
+
+Example customer questions (Egyptian Arabic):
+- النت بتاعكم متاح في منطقتي؟
+- هتوصلوا لمنطقتنا إمتى؟
+
+## 3. Pricing, Fees and Billing
+
+The single fee table, add-ons, invoices, late payment and invoice disputes.
+
+### 3.1 POL-PRC-002 — One-time Fees (Fee Table)
+
+Policy ID: POL-PRC-002. Version 2.0. Effective date 2026-01-15. Related policies: POL-INS-001, POL-MOV-001, POL-TEC-003, POL-ACC-001, POL-ACC-002, POL-BIL-002, POL-SUB-002, POL-APT-002, POL-RTR-002, POL-DLV-001.
+
+Scope: All one-time fees. Other policies refer to these amounts.
+
+Steps and procedure:
+- Home internet installation: EGP 150.
+- Moving the service to a new address: EGP 150.
+- Technician visit when the fault is inside the customer's home wiring or customer-owned equipment: EGP 150.
+- SIM replacement or eSIM conversion: EGP 30.
+- Line ownership transfer: EGP 50.
+- Late payment fee: EGP 50.
+- Reconnection after suspension: EGP 50.
+- Extra package change in the same billing cycle (after the first free change): EGP 25.
+- Rescheduling a technician appointment less than 24 hours before it: EGP 50.
+- Customer not present at a booked appointment: EGP 100.
+- Router not returned after cancellation, or damaged by the customer: EGP 900.
+- Device delivery below EGP 1,500 order value: EGP 60.
+
+Fees and financial conditions:
+- As listed above.
+
+Exceptions:
+- Fees are waived in the cases written in the specific policies (for example POL-APT-002 and POL-MOV-001).
+
+Example customer questions (English):
+- How much is the installation fee?
+- What is the reconnection fee?
+
+Example customer questions (Egyptian Arabic):
+- رسوم التركيب كام؟
+- رسوم إعادة تشغيل الخط كام؟
+
+### 3.2 POL-PRC-003 — Data Add-ons
+
+Policy ID: POL-PRC-003. Version 1.1. Effective date 2026-01-15. Related policies: POL-PKG-001, POL-PKG-002, POL-SUB-001.
+
+Scope: Extra data for home internet and mobile lines.
+
+Eligibility conditions:
+- Active accounts (not Suspended).
+
+Required customer information:
+- Account number or registered mobile number.
+
+Steps and procedure:
+- Home internet add-on 25 GB: EGP 60.
+- Home internet add-on 50 GB: EGP 110.
+- Mobile add-on 2 GB: EGP 30.
+- Add-ons are bought in the app or by customer service and are added to the next invoice.
+- Add-on data is valid until the end of the current billing cycle and does not roll over.
+
+Time limits:
+- Valid until the end of the current billing cycle.
+
+Fees and financial conditions:
+- EGP 60, EGP 110 or EGP 30 as listed above.
+
+Exceptions:
+- Buying an add-on restores the normal package speed immediately.
+
+Example customer questions (English):
+- My quota finished, how can I get more data?
+- How much is a 25 GB add-on?
+
+Example customer questions (Egyptian Arabic):
+- الباقة خلصت، أزود جيجات إزاي؟
+- الـ 25 جيجا الزيادة بكام؟
+
+### 3.3 POL-BIL-001 — Monthly Invoices
+
+Policy ID: POL-BIL-001. Version 1.0. Effective date 2026-01-15. Related policies: POL-BIL-002, POL-BIL-003, POL-SUB-002, POL-PAY-001.
+
+Scope: Invoices for home internet and postpaid lines.
+
+Required customer information:
+- Account number.
+
+Steps and procedure:
+- The invoice is issued on the 1st day of each month for the coming month's subscription plus usage-based items (add-ons, one-time fees) of the previous month.
+- The invoice is sent by SMS and shown in the app.
+- Payment is due by the 15th day of the month.
+- Prorated charges after a package change are explained in POL-SUB-002.
+
+Time limits:
+- Due date: the 15th day of the month.
+
+Example customer questions (English):
+- When is my bill due?
+- Why is my invoice higher this month?
+
+Example customer questions (Egyptian Arabic):
+- آخر ميعاد لدفع الفاتورة إمتى؟
+- الفاتورة زايدة الشهر ده ليه؟
+
+### 3.4 POL-BIL-002 — Late Payment, Suspension and Reconnection
+
+Policy ID: POL-BIL-002. Version 1.2. Effective date 2026-01-15. Related policies: POL-BIL-001, POL-BIL-003, POL-PRC-002, POL-CAN-002, POL-RTR-002.
+
+Scope: Unpaid invoices.
+
+Required customer information:
+- Account number.
+
+Steps and procedure:
+- If the invoice is not paid by the 15th, a late payment fee of EGP 50 is added on the 16th.
+- If it is still unpaid on the 25th, the account is Suspended.
+- After full payment, the service is reconnected within 24 hours and a reconnection fee of EGP 50 is added to the next invoice.
+- After 60 days without payment the account is Disconnected and the contract is terminated; the early termination fee in POL-CAN-002 applies and the router must be returned (POL-RTR-002).
+
+Time limits:
+- Late fee on the 16th; suspension on the 25th; reconnection within 24 hours of payment; disconnection after 60 days.
+
+Fees and financial conditions:
+- Late payment fee EGP 50; reconnection fee EGP 50 (POL-PRC-002).
+
+Exceptions:
+- An amount under an open invoice dispute (POL-BIL-003) does not cause a late fee or suspension while the dispute is investigated.
+
+Example customer questions (English):
+- My line was suspended, how do I get it back?
+- Is there a fee if I pay late?
+
+Example customer questions (Egyptian Arabic):
+- الخط اتقفل عشان الفاتورة، يرجع إمتى؟
+- لو دفعت متأخر فيه غرامة؟
+
+### 3.5 POL-BIL-003 — Invoice Disputes
+
+Policy ID: POL-BIL-003. Version 1.1. Effective date 2026-01-15. Related policies: POL-BIL-002, POL-REF-002, POL-CMP-002.
+
+Scope: Customers who believe an invoice is wrong.
+
+Eligibility conditions:
+- The dispute is raised within 30 calendar days of the invoice date.
+
+Required customer information:
+- Account number, invoice month and the disputed line items.
+
+Steps and procedure:
+- Check for an existing billing ticket for the same invoice before creating a new one.
+- Create a billing ticket for the disputed items.
+- The billing team investigates within 10 business days.
+- The undisputed part of the invoice must still be paid by the due date.
+- If the dispute is accepted, the amount is credited to the next invoice (POL-REF-002).
+
+Time limits:
+- Raise within 30 calendar days of the invoice date; investigation up to 10 business days.
+
+Exceptions:
+- During the investigation the disputed amount causes no late fee and no suspension (POL-BIL-002).
+
+Escalation conditions:
+- If the investigation exceeds 10 business days, the ticket becomes high priority.
+
+Example customer questions (English):
+- My bill has a charge I don't recognise.
+- I was charged for an add-on I never bought.
+
+Example customer questions (Egyptian Arabic):
+- الفاتورة فيها مبلغ مش فاهمه.
+- اتحسب عليا جيجات زيادة أنا ما طلبتهاش.
+
+## 4. Payment Methods and Payment Failures
+
+How invoices and devices can be paid, failed payments, auto-pay and installments.
+
+### 4.1 POL-PAY-001 — Accepted Payment Methods
+
+Policy ID: POL-PAY-001. Version 1.1. Effective date 2026-01-15. Related policies: POL-PAY-002, POL-PAY-003, POL-PAY-004, POL-IDV-001.
+
+Scope: Invoice payments and device purchases.
+
+Steps and procedure:
+- Debit and credit cards (Visa, Mastercard, Meeza) in the app or website.
+- Orbita Connect Wallet.
+- Cash at Orbita Connect stores and payment kiosks.
+- Cash on delivery for device orders up to EGP 10,000.
+- The assistant never asks for a card number, CVV, PIN or one-time password on the phone.
+
+Time limits:
+- Payments in the app are reflected on the account within 1 hour; kiosk payments within 24 hours.
+
+Fees and financial conditions:
+- No extra fee for any payment method.
+
+Example customer questions (English):
+- How can I pay my bill?
+- Can I pay cash for a phone?
+
+Example customer questions (Egyptian Arabic):
+- أدفع الفاتورة إزاي؟
+- ينفع أدفع كاش وأنا باستلم الموبايل؟
+
+### 4.2 POL-PAY-002 — Failed Payments and Held Amounts
+
+Policy ID: POL-PAY-002. Version 1.0. Effective date 2026-01-15. Related policies: POL-REX-001, POL-BIL-002.
+
+Scope: Card payments that fail or stay pending.
+
+Required customer information:
+- Account or order number, payment date and the last 4 digits of the card.
+
+Steps and procedure:
+- If a card payment fails, the invoice stays unpaid; the customer can retry up to 3 times in 24 hours.
+- If money was deducted but the payment failed, the bank releases the held amount within 3 to 7 business days; Orbita Connect cannot speed this up.
+- If it is not released after 7 business days, a billing ticket is created and the payment team sends a payment confirmation letter within 2 business days.
+
+Time limits:
+- Held amount release: 3 to 7 business days.
+
+Fees and financial conditions:
+- No fee for failed payments.
+
+Exceptions:
+- Two successful charges for the same invoice or order are duplicate charges (POL-REX-001).
+
+Required supporting documents:
+- Bank statement line showing the deduction.
+
+Escalation conditions:
+- Held amount not released after 7 business days: high-priority billing ticket.
+
+Example customer questions (English):
+- The payment failed but the money left my account.
+
+Example customer questions (Egyptian Arabic):
+- الدفع فشل بس الفلوس اتخصمت من الكارت.
+
+### 4.3 POL-PAY-003 — Automatic Payment (Auto-pay)
+
+Policy ID: POL-PAY-003. Version 1.0. Effective date 2026-01-15. Related policies: POL-BIL-002, POL-PAY-001.
+
+Scope: Automatic monthly invoice payment by card.
+
+Eligibility conditions:
+- Accounts with a saved card in the app.
+
+Steps and procedure:
+- Auto-pay charges the saved card on the 10th day of the month.
+- If the auto-pay charge fails, the customer receives an SMS and must pay manually by the 15th to avoid the late fee (POL-BIL-002).
+- Auto-pay can be switched off in the app at any time.
+
+Time limits:
+- Charge on the 10th.
+
+Example customer questions (English):
+- When does auto-pay take the money?
+
+Example customer questions (Egyptian Arabic):
+- الدفع التلقائي بيسحب الفلوس إمتى؟
+
+### 4.4 POL-PAY-004 — Device Installments and Bundles
+
+Policy ID: POL-PAY-004. Version 1.1. Effective date 2026-01-15. Related policies: POL-CAN-002, POL-PKG-002, POL-GEN-003.
+
+Scope: Paying for devices in installments.
+
+Eligibility conditions:
+- Device orders of EGP 3,000 or more.
+
+Required customer information:
+- National ID.
+
+Steps and procedure:
+- Installments through the partner InstaSplit (a fictional partner): 6 or 12 months; approval, interest and fees are decided by InstaSplit, not by Orbita Connect.
+- Bundle: a phone with a 12-month Line 300 or Line 500 contract; the phone price is split over 12 monthly invoices with no interest.
+- If a bundle line is cancelled before 12 months, all remaining phone installments become due on the final invoice (POL-CAN-002).
+
+Time limits:
+- Bundle contract: 12 months.
+
+Fees and financial conditions:
+- Orbita Connect does not publish InstaSplit interest or fees; the assistant must not quote them.
+
+Required supporting documents:
+- National ID.
+
+Escalation conditions:
+- InstaSplit interest or approval questions are referred to InstaSplit.
+
+Example customer questions (English):
+- Can I buy a phone in installments?
+- What is the interest on 12-month installments?
+
+Example customer questions (Egyptian Arabic):
+- ينفع أقسط الموبايل؟
+- فوايد التقسيط على 12 شهر كام؟
+
+## 5. Refund and Reimbursement Policies
+
+How and when refunds are paid, account credit, and late refunds.
+
+### 5.1 POL-REF-001 — Refund Timelines by Payment Method
+
+Policy ID: POL-REF-001. Version 2.0. Effective date 2026-01-15. Related policies: POL-REF-002, POL-REF-003, POL-DEV-001, POL-CMP-003.
+
+Scope: Approved refunds of device returns, cancelled device orders and duplicate charges.
+
+Eligibility conditions:
+- The refund was approved (for returned devices: the device passed inspection, POL-DEV-001).
+
+Required customer information:
+- Order or account number.
+
+Steps and procedure:
+- Refunds go back to the original payment method.
+- Card: within 7 to 10 business days after approval.
+- Orbita Connect Wallet: within 24 hours.
+- Cash payments: refunded in the store, or by bank transfer within 5 to 7 business days to an account in the customer's name.
+- InstaSplit installments: through InstaSplit within up to 14 business days.
+
+Time limits:
+- Card 7-10 business days; wallet 24 hours; bank transfer 5-7 business days; InstaSplit up to 14 business days.
+
+Fees and financial conditions:
+- Refunds are free of charge; deductions only under POL-DEV-002.
+
+Exceptions:
+- Refunds of invoice amounts are credited to the next invoice instead (POL-REF-002).
+- Refunds are paused while a bank chargeback on the same payment is open (POL-CMP-003).
+
+Escalation conditions:
+- If the refund has not arrived 3 business days after the maximum time, follow POL-REF-003.
+
+Example customer questions (English):
+- How long does a refund to my card take?
+- When will I get my money back for the returned phone?
+
+Example customer questions (Egyptian Arabic):
+- إيه شروط استرجاع الفلوس؟
+- الفلوس هترجع على الكارت بعد قد إيه؟
+- عايزة أعمل refund، إيه الإجراءات؟
+
+### 5.2 POL-REF-002 — Account Credit on the Next Invoice
+
+Policy ID: POL-REF-002. Version 1.0. Effective date 2026-01-15. Related policies: POL-BIL-003, POL-OUT-002, POL-APT-002, POL-CAN-001.
+
+Scope: Money owed to a customer on a home internet or mobile account.
+
+Eligibility conditions:
+- Accepted invoice disputes (POL-BIL-003), outage compensation (POL-OUT-002), technician no-show credit (POL-APT-002).
+
+Required customer information:
+- Account number.
+
+Steps and procedure:
+- The amount is credited to the next invoice as account credit.
+- If the credit is larger than the next invoice, the remainder is carried to the following invoices.
+- Account credit is paid out in cash only when the account is closed with a positive balance (bank transfer within 5 to 7 business days).
+
+Time limits:
+- Credit appears on the next invoice.
+
+Example customer questions (English):
+- Will I get the compensation in cash?
+
+Example customer questions (Egyptian Arabic):
+- التعويض هيرجعلي فلوس ولا رصيد؟
+
+### 5.3 POL-REF-003 — Late Refund Follow-up
+
+Policy ID: POL-REF-003. Version 1.0. Effective date 2026-01-15. Related policies: POL-REF-001, POL-CMP-001.
+
+Scope: Approved refunds that did not arrive.
+
+Eligibility conditions:
+- More than 3 business days after the maximum time in POL-REF-001.
+
+Required customer information:
+- Order number and payment method.
+
+Steps and procedure:
+- Check for an existing ticket for the same refund before creating a new one.
+- Create a high-priority billing ticket for the finance team.
+- The finance team sends a refund reference number (ARN for cards) within 2 business days.
+
+Time limits:
+- Finance reply: 2 business days.
+
+Escalation conditions:
+- If finance misses the 2 business days, the case goes to a supervisor.
+
+Example customer questions (English):
+- My refund was approved two weeks ago and I still have nothing.
+
+Example customer questions (Egyptian Arabic):
+- الريفند اتوافق عليه من أسبوعين ولسه الفلوس موصلتش.
+
+## 6. Device Returns and Exchanges
+
+Returning and exchanging devices bought from Orbita Connect.
+
+### 6.1 POL-DEV-001 — Device Return Window
+
+Policy ID: POL-DEV-001. Version 2.0. Effective date 2026-01-15. Related policies: POL-DEV-002, POL-DEV-003, POL-REF-001, POL-WAR-002.
+
+Scope: Change-of-mind returns of devices bought online or in stores.
+
+Eligibility conditions:
+- Within 14 calendar days of delivery or store purchase.
+- Device unused, complete and in its original packaging.
+- Not in the non-returnable list (POL-DEV-003).
+
+Required customer information:
+- Order number or store receipt.
+
+Steps and procedure:
+- Request the return in the app, by phone or in any store; a return number (OC-RMA- followed by 6 digits) is issued.
+- Hand the device in at a store or to the courier (pickup is free for online orders).
+- The device is inspected within 2 business days and refunded under POL-REF-001.
+
+Time limits:
+- 14 calendar days; inspection within 2 business days.
+
+Fees and financial conditions:
+- Opened devices: restocking fee under POL-DEV-002.
+
+Exceptions:
+- Defective devices follow POL-WAR-002 and have no fees.
+
+Required supporting documents:
+- Store receipt for store purchases.
+
+Escalation conditions:
+- Requests after day 14 are declined by the assistant; a human colleague may review exceptional cases.
+
+Example customer questions (English):
+- Can I return a phone I bought last week?
+- What is your return policy for devices?
+
+Example customer questions (Egyptian Arabic):
+- ينفع أرجع الموبايل اللي اشتريته الأسبوع اللي فات؟
+- سياسة الإرجاع للأجهزة إيه؟
+
+### 6.2 POL-DEV-002 — Returns of Opened, Non-defective Devices
+
+Policy ID: POL-DEV-002. Version 1.1. Effective date 2026-01-15. Related policies: POL-DEV-001, POL-DEV-003.
+
+Scope: Devices whose box was opened but which work normally.
+
+Eligibility conditions:
+- Within 14 calendar days of delivery.
+- Complete and undamaged.
+
+Required customer information:
+- Order number.
+
+Steps and procedure:
+- The return follows POL-DEV-001.
+- A restocking fee of 10 percent of the price, with a minimum of EGP 150, is deducted from the refund.
+
+Time limits:
+- 14 calendar days.
+
+Fees and financial conditions:
+- Restocking fee: 10 percent, minimum EGP 150.
+
+Exceptions:
+- Phones and tablets that were activated (set up with an account) can only be returned if defective (POL-DEV-003).
+
+Example customer questions (English):
+- I opened the laptop box but didn't use it, can I return it?
+
+Example customer questions (Egyptian Arabic):
+- فتحت كرتونة اللابتوب بس مستخدمتوش، ينفع أرجعه؟
+
+### 6.3 POL-DEV-003 — Non-returnable Items
+
+Policy ID: POL-DEV-003. Version 1.0. Effective date 2026-01-15. Related policies: POL-DEV-001, POL-WAR-002.
+
+Scope: Items that cannot be returned for change of mind.
+
+Eligibility conditions:
+- Change-of-mind returns only; defective items are covered by POL-WAR-002.
+
+Steps and procedure:
+- Activated phones and tablets.
+- SIM cards and eSIM profiles.
+- Opened headphones and earphones (hygiene).
+- Recharge and gift cards.
+
+Exceptions:
+- These items can still be returned if defective or damaged on arrival.
+
+Example customer questions (English):
+- Can I return opened earphones?
+
+Example customer questions (Egyptian Arabic):
+- ينفع أرجع السماعة بعد ما فتحتها؟
+
+### 6.4 POL-DEV-004 — Device Exchanges
+
+Policy ID: POL-DEV-004. Version 1.0. Effective date 2026-01-15. Related policies: POL-DEV-001, POL-DEV-003, POL-REF-001.
+
+Scope: Exchanging a device for another color or model.
+
+Eligibility conditions:
+- Within 14 calendar days of delivery, same conditions as POL-DEV-001.
+- The new device is in stock.
+
+Required customer information:
+- Order number and the requested device.
+
+Steps and procedure:
+- If the new device costs more, the customer pays the difference; if it costs less, the difference is refunded under POL-REF-001.
+- One exchange per order is allowed.
+
+Time limits:
+- 14 calendar days.
+
+Fees and financial conditions:
+- No exchange fee.
+
+Exceptions:
+- Non-returnable items (POL-DEV-003) cannot be exchanged unless defective.
+
+Example customer questions (English):
+- Can I swap my phone for another color?
+
+Example customer questions (Egyptian Arabic):
+- ممكن أبدل الموبايل بلون تاني؟
+
+## 7. Cancellation
+
+Cancelling home internet and mobile services, contracts, the cooling-off period, device orders and router return.
+
+### 7.1 POL-CAN-001 — Cancelling Home Internet or a Mobile Line
+
+Policy ID: POL-CAN-001. Version 2.0. Effective date 2026-01-15. Related policies: POL-CAN-002, POL-CAN-003, POL-RTR-002, POL-MOV-001, POL-REF-002.
+
+Scope: Customer-requested cancellation of a subscription.
+
+Eligibility conditions:
+- Account holder verified under POL-IDV-001.
+
+Required customer information:
+- Account number and the service to cancel.
+
+Steps and procedure:
+- The cancellation request is taken by phone, in the app or in a store.
+- The cancellation takes effect at the end of the current billing cycle; the current month is not refunded.
+- If the contract is still within its 12-month period, the early termination fee in POL-CAN-002 is added to the final invoice.
+- Home internet: the router must be returned under POL-RTR-002.
+
+Time limits:
+- Effective at the end of the current billing cycle.
+
+Fees and financial conditions:
+- No cancellation fee after the 12-month contract period.
+
+Exceptions:
+- Within 14 days of activation the cooling-off rules of POL-CAN-003 apply instead.
+- If the customer moves to an address that is not covered, POL-MOV-001 applies (no early termination fee).
+
+Example customer questions (English):
+- I want to cancel my internet.
+- Is there a fee to cancel the service?
+
+Example customer questions (Egyptian Arabic):
+- عايز ألغي اشتراك النت.
+- هل في رسوم على إلغاء الخدمة؟
+
+### 7.2 POL-CAN-002 — Contract Period and Early Termination Fee
+
+Policy ID: POL-CAN-002. Version 1.2. Effective date 2026-01-15. Related policies: POL-CAN-001, POL-CAN-003, POL-MOV-001, POL-OUT-002, POL-PAY-004.
+
+Scope: Home internet contracts and phone bundles.
+
+Eligibility conditions:
+- Home internet subscriptions have a 12-month contract that includes the router.
+- Phone bundles have a 12-month line contract (POL-PAY-004).
+
+Required customer information:
+- Account number.
+
+Steps and procedure:
+- Home internet cancelled before 12 months: early termination fee of EGP 50 for each remaining month, with a maximum of EGP 500.
+- Phone bundle cancelled before 12 months: all remaining phone installments are added to the final invoice; no other early termination fee applies.
+- After 12 months the contract continues month to month and can be cancelled without a fee.
+
+Time limits:
+- Contract: 12 months from activation.
+
+Fees and financial conditions:
+- EGP 50 per remaining month, maximum EGP 500 (home internet).
+
+Exceptions:
+- No early termination fee during the cooling-off period (POL-CAN-003), when the new address is not covered (POL-MOV-001), or when a confirmed outage lasted more than 7 days in one billing cycle (POL-OUT-002).
+
+Example customer questions (English):
+- How much is the early termination fee?
+- I still have 4 months on my contract, what do I pay if I cancel?
+
+Example customer questions (Egyptian Arabic):
+- لو لغيت قبل ما العقد يخلص هدفع كام؟
+- فاضل في العقد 4 شهور، لو لغيت هدفع كام؟
+
+### 7.3 POL-CAN-003 — Cooling-off Period (14 Days)
+
+Policy ID: POL-CAN-003. Version 1.0. Effective date 2026-01-15. Related policies: POL-CAN-001, POL-CAN-002, POL-RTR-002, POL-DEV-001.
+
+Scope: Cancelling a new home internet or mobile subscription shortly after activation.
+
+Eligibility conditions:
+- Cancellation requested within 14 calendar days of activation.
+
+Required customer information:
+- Account number.
+
+Steps and procedure:
+- No early termination fee is charged.
+- The first month's subscription is refunded if total data usage is 5 GB or less; otherwise only the days after the cancellation date are refunded.
+- The installation fee of EGP 150 is not refunded once the installation was done.
+- The router must be returned under POL-RTR-002.
+
+Time limits:
+- 14 calendar days from activation.
+
+Fees and financial conditions:
+- Installation fee not refunded.
+
+Exceptions:
+- Phone bundles: the phone follows the device return rules (POL-DEV-001).
+
+Example customer questions (English):
+- I subscribed last week and want to cancel, do I get my money back?
+
+Example customer questions (Egyptian Arabic):
+- اشتركت من أسبوع وعايز ألغي، هسترد فلوسي؟
+
+### 7.4 POL-CAN-004 — Cancelling a Device Order
+
+Policy ID: POL-CAN-004. Version 1.0. Effective date 2026-01-15. Related policies: POL-GEN-002, POL-REF-001, POL-DEV-001, POL-DLV-003.
+
+Scope: Online device orders.
+
+Eligibility conditions:
+- The order status is Placed, Confirmed or Packed (POL-GEN-002).
+
+Required customer information:
+- Order number.
+
+Steps and procedure:
+- Cancellation is free of charge until the order is Shipped; a confirmed order can still be cancelled.
+- The full amount including delivery fee is refunded under POL-REF-001.
+- After the order is Shipped it cannot be cancelled; the customer may refuse delivery or return the device under POL-DEV-001.
+
+Time limits:
+- Until the status is Shipped.
+
+Fees and financial conditions:
+- No cancellation fee.
+
+Exceptions:
+- Delayed orders (POL-DLV-003) can be cancelled with a full refund even after shipping.
+
+Example customer questions (English):
+- Can I cancel my phone order after it was confirmed?
+
+Example customer questions (Egyptian Arabic):
+- ممكن ألغي الطلب بعد ما اتأكد؟
+
+### 7.5 POL-RTR-002 — Router Return after Cancellation
+
+Policy ID: POL-RTR-002. Version 1.1. Effective date 2026-01-15. Related policies: POL-CAN-001, POL-RTR-001, POL-PRC-002.
+
+Scope: Routers provided with a home internet contract.
+
+Eligibility conditions:
+- Every cancelled or disconnected home internet account.
+
+Required customer information:
+- Account number.
+
+Steps and procedure:
+- Return the router with its power adapter within 14 calendar days of the cancellation date, at any store or by free courier pickup.
+- If the router is not returned in time, or is returned damaged by the customer, a router fee of EGP 900 is added to the final invoice.
+
+Time limits:
+- 14 calendar days after cancellation.
+
+Fees and financial conditions:
+- Router fee EGP 900 (POL-PRC-002).
+
+Example customer questions (English):
+- Do I have to return the router when I cancel?
+
+Example customer questions (Egyptian Arabic):
+- لازم أرجع الراوتر لما ألغي؟
+
+## 8. Device Shipping and Delivery
+
+Delivery times, fees and delivery attempts for device orders.
+
+### 8.1 POL-DLV-001 — Delivery Times and Fees
+
+Policy ID: POL-DLV-001. Version 1.0. Effective date 2026-01-15. Related policies: POL-DLV-002, POL-DLV-003, POL-PRC-002.
+
+Scope: Online device orders delivered in Egypt.
+
+Eligibility conditions:
+- Orders after they are Confirmed.
+
+Required customer information:
+- Delivery governorate.
+
+Steps and procedure:
+- Greater Cairo and Alexandria: 1 to 3 business days.
+- Other governorates: 3 to 6 business days.
+- Delivery costs EGP 60 for orders below EGP 1,500 and is free from EGP 1,500.
+- Store pickup is free and ready within 1 business day.
+
+Time limits:
+- As listed; the time starts when the order is Confirmed.
+
+Fees and financial conditions:
+- EGP 60 below EGP 1,500; free from EGP 1,500.
+
+Escalation conditions:
+- An order is delayed when it exceeds the maximum time by 2 business days (POL-DLV-003).
+
+Example customer questions (English):
+- How long does delivery to Assiut take?
+- Is delivery free?
+
+Example customer questions (Egyptian Arabic):
+- التوصيل لأسيوط بياخد قد إيه؟
+- التوصيل مجاني؟
+
+### 8.2 POL-DLV-002 — Delivery Attempts
+
+Policy ID: POL-DLV-002. Version 1.0. Effective date 2026-01-15. Related policies: POL-DLV-001, POL-REF-001.
+
+Scope: Courier delivery of device orders.
+
+Required customer information:
+- Order number.
+
+Steps and procedure:
+- The courier makes up to 2 delivery attempts on 2 different business days and calls before each attempt.
+- After 2 failed attempts the order is cancelled and refunded under POL-REF-001 minus the delivery fee.
+
+Time limits:
+- 2 attempts.
+
+Fees and financial conditions:
+- The delivery fee is kept after 2 failed attempts.
+
+Exceptions:
+- If the courier did not call before coming, the delivery fee is refunded too.
+
+Example customer questions (English):
+- I missed the courier twice, what happens now?
+
+Example customer questions (Egyptian Arabic):
+- المندوب جه مرتين وأنا مش موجود، كده الطلب هيتلغي؟
+
+## 9. Delayed or Missing Device Orders
+
+Late orders, orders marked delivered but not received, and devices damaged on arrival.
+
+### 9.1 POL-DLV-003 — Delayed Device Orders
+
+Policy ID: POL-DLV-003. Version 1.0. Effective date 2026-01-15. Related policies: POL-DLV-001, POL-CAN-004, POL-REF-001.
+
+Scope: Orders not delivered within POL-DLV-001.
+
+Eligibility conditions:
+- The maximum delivery time was exceeded by 2 business days or more.
+
+Required customer information:
+- Order number.
+
+Steps and procedure:
+- Check for an existing delivery ticket for the same order first.
+- Create a delivery ticket; the logistics team gives a new delivery date within 1 business day.
+- The customer may cancel instead, even if the order is Shipped, with a full refund including the delivery fee.
+
+Time limits:
+- Delayed = maximum time + 2 business days; logistics reply within 1 business day.
+
+Exceptions:
+- Delays caused by a wrong address or an unreachable customer are not covered.
+
+Escalation conditions:
+- A second missed date makes the ticket high priority.
+
+Example customer questions (English):
+- My phone order is a week late.
+
+Example customer questions (Egyptian Arabic):
+- طلب الموبايل متأخر أسبوع، أعمل إيه؟
+
+### 9.2 POL-DLV-004 — Order Not Received or Damaged on Arrival
+
+Policy ID: POL-DLV-004. Version 1.0. Effective date 2026-01-15. Related policies: POL-REF-001, POL-WAR-002.
+
+Scope: Orders marked Delivered but not received, and devices delivered damaged or wrong.
+
+Eligibility conditions:
+- Reported within 48 hours of the Delivered status.
+
+Required customer information:
+- Order number; photos for damaged or wrong items.
+
+Steps and procedure:
+- Create a high-priority delivery ticket.
+- Not received: the logistics team investigates with the courier within 5 business days; if the parcel is not found, the customer chooses a replacement or a full refund.
+- Damaged or wrong item: free pickup and replacement or full refund, including the delivery fee.
+
+Time limits:
+- Report within 48 hours; investigation up to 5 business days.
+
+Fees and financial conditions:
+- No fees.
+
+Exceptions:
+- Reports after 48 hours are reviewed by a human colleague; the outcome cannot be promised.
+
+Required supporting documents:
+- Photos of the device and packaging.
+
+Escalation conditions:
+- Reports after 48 hours are transferred to a human colleague.
+
+Example customer questions (English):
+- The app says delivered but I never got the parcel.
+- The laptop arrived with a cracked screen.
+
+Example customer questions (Egyptian Arabic):
+- الأبلكيشن كاتب إن الطلب اتسلم بس أنا ماستلمتش حاجة.
+- اللابتوب وصل الشاشة مكسورة.
+
+## 10. Warranty, Defects and Routers
+
+Device warranty, early defects, exclusions and the router provided with home internet.
+
+### 10.1 POL-WAR-001 — Device Warranty Periods and Repairs
+
+Policy ID: POL-WAR-001. Version 1.1. Effective date 2026-01-15. Related policies: POL-WAR-002, POL-WAR-003, POL-RTR-001.
+
+Scope: Devices bought from Orbita Connect.
+
+Eligibility conditions:
+- Proof of purchase (order number or receipt).
+
+Required customer information:
+- Order number and serial number or IMEI.
+
+Steps and procedure:
+- Phones, tablets and laptops: 12 months from delivery.
+- Routers bought separately: 12 months.
+- Accessories: 6 months.
+- Warranty repairs are done by the service centre within 15 business days of receiving the device.
+- If the device cannot be repaired, or the repair takes more than 30 business days, it is replaced with the same or an equivalent model.
+
+Time limits:
+- 12 or 6 months; repair 15 business days; replacement after 30 business days.
+
+Fees and financial conditions:
+- Warranty repairs are free.
+
+Exceptions:
+- Exclusions are listed in POL-WAR-003.
+
+Required supporting documents:
+- Receipt or order number.
+
+Escalation conditions:
+- A repair exceeding 15 business days is escalated to the service centre manager (high priority).
+
+Example customer questions (English):
+- How long is the warranty on a phone?
+- My laptop has been in repair for a month.
+
+Example customer questions (Egyptian Arabic):
+- الموبايل عليه ضمان قد إيه؟
+- اللابتوب بقاله شهر في الصيانة.
+
+### 10.2 POL-WAR-002 — Defects within 14 Days of Delivery
+
+Policy ID: POL-WAR-002. Version 1.0. Effective date 2026-01-15. Related policies: POL-DEV-001, POL-WAR-001, POL-REF-001.
+
+Scope: Devices with a manufacturing defect found within 14 calendar days of delivery.
+
+Eligibility conditions:
+- Reported within 14 calendar days of delivery.
+- No damage excluded by POL-WAR-003.
+
+Required customer information:
+- Order number and a description of the defect.
+
+Steps and procedure:
+- Create a technical ticket and confirm the defect with basic checks.
+- The customer chooses a replacement or a full refund (POL-REF-001).
+- Pickup is free and no restocking fee applies.
+
+Time limits:
+- 14 calendar days; after that, warranty repair under POL-WAR-001.
+
+Fees and financial conditions:
+- None.
+
+Example customer questions (English):
+- My new phone stopped working after 5 days.
+
+Example customer questions (Egyptian Arabic):
+- الموبايل الجديد عطل بعد خمس أيام.
+
+### 10.3 POL-WAR-003 — Warranty Exclusions
+
+Policy ID: POL-WAR-003. Version 1.0. Effective date 2026-01-15. Related policies: POL-WAR-001, POL-GEN-003.
+
+Scope: Damage not covered by the warranty.
+
+Steps and procedure:
+- Physical damage after delivery (drops, cracked screens, bent frames).
+- Liquid damage.
+- Repairs by anyone other than an authorised service centre.
+- Damage from power surges.
+
+Fees and financial conditions:
+- Out-of-warranty repairs are quoted by the service centre after inspection; the assistant cannot quote repair prices.
+
+Example customer questions (English):
+- I dropped my phone, does the warranty cover the screen?
+
+Example customer questions (Egyptian Arabic):
+- الموبايل وقع واتكسرت الشاشة، الضمان يغطي ده؟
+
+### 10.4 POL-RTR-001 — Router Provided with Home Internet
+
+Policy ID: POL-RTR-001. Version 1.1. Effective date 2026-01-15. Related policies: POL-RTR-002, POL-TEC-001, POL-PRC-002.
+
+Scope: Routers given with a home internet contract.
+
+Eligibility conditions:
+- Active home internet contract.
+
+Required customer information:
+- Account number.
+
+Steps and procedure:
+- The router is provided free of charge and remains the property of Orbita Connect.
+- A faulty router is replaced free of charge: same day in a store if in stock, otherwise a technician or courier delivers a replacement within 3 business days.
+- A router damaged by the customer (liquid, burns, broken housing) is replaced for EGP 900.
+
+Time limits:
+- Replacement within 3 business days.
+
+Fees and financial conditions:
+- Damaged by the customer: EGP 900 (POL-PRC-002).
+
+Exceptions:
+- Customer-owned routers are supported only for basic settings; their faults are not repaired by Orbita Connect.
+
+Example customer questions (English):
+- My router stopped working, will you replace it?
+
+Example customer questions (Egyptian Arabic):
+- الراوتر بايظ، هتغيروهولي؟
+
+## 11. Complaints and Dispute Handling
+
+Complaints, reviews of decisions and bank chargebacks.
+
+### 11.1 POL-CMP-001 — Complaint Registration and Response Times
+
+Policy ID: POL-CMP-001. Version 1.0. Effective date 2026-01-15. Related policies: POL-CMP-002, POL-ESC-001.
+
+Scope: Complaints about service, staff, technicians, network quality or devices.
+
+Eligibility conditions:
+- Every customer.
+
+Required customer information:
+- Description; account or order number if related.
+
+Steps and procedure:
+- Every complaint gets a complaint ticket immediately.
+- A complaints specialist contacts the customer within 2 business days.
+- The resolution target is 7 business days.
+
+Time limits:
+- Contact within 2 business days; resolution within 7 business days.
+
+Escalation conditions:
+- Complaints about safety or threats of legal action are transferred to a human colleague immediately.
+
+Example customer questions (English):
+- I want to complain about the technician.
+- How long will my complaint take?
+
+Example customer questions (Egyptian Arabic):
+- عايز أعمل شكوى في الفني.
+- الشكوى هتتحل في قد إيه؟
+
+### 11.2 POL-CMP-002 — Review of a Decision
+
+Policy ID: POL-CMP-002. Version 1.0. Effective date 2026-01-15. Related policies: POL-CMP-001, POL-BIL-003.
+
+Scope: Customers who disagree with a billing, refund, return or warranty decision.
+
+Eligibility conditions:
+- Requested within 14 calendar days of the decision.
+
+Required customer information:
+- Ticket number of the original case.
+
+Steps and procedure:
+- A supervisor who did not take the original decision reviews it.
+- The final decision is given within 5 business days.
+
+Time limits:
+- Request within 14 calendar days; decision within 5 business days.
+
+Escalation conditions:
+- Reviews are always handled by a human colleague.
+
+Example customer questions (English):
+- I disagree with the result of my invoice dispute.
+
+Example customer questions (Egyptian Arabic):
+- أنا مش موافق على نتيجة شكوى الفاتورة.
+
+### 11.3 POL-CMP-003 — Bank Chargebacks
+
+Policy ID: POL-CMP-003. Version 1.0. Effective date 2026-01-15. Related policies: POL-REF-001, POL-REX-001.
+
+Scope: Card payments disputed with the customer's bank.
+
+Required customer information:
+- Account or order number.
+
+Steps and procedure:
+- While a chargeback is open, refunds for the same payment through Orbita Connect are paused.
+- The bank decides the chargeback; Orbita Connect provides evidence.
+
+Time limits:
+- Set by the customer's bank.
+
+Escalation conditions:
+- Chargeback questions are transferred to a human colleague from billing.
+
+Example customer questions (English):
+- I opened a dispute with my bank, will you still refund me?
+
+Example customer questions (Egyptian Arabic):
+- عملت اعتراض في البنك، هترجعولي الفلوس برضه؟
+
+## 12. Account and Line Management
+
+SIM replacement, ownership transfer and moving to a new address.
+
+### 12.1 POL-ACC-001 — SIM Replacement and eSIM
+
+Policy ID: POL-ACC-001. Version 1.0. Effective date 2026-01-15. Related policies: POL-IDV-001, POL-PRC-002.
+
+Scope: Lost, stolen or damaged SIM cards and eSIM conversion.
+
+Eligibility conditions:
+- The line owner in person with their national ID.
+
+Required customer information:
+- Mobile number and national ID.
+
+Steps and procedure:
+- A lost or stolen SIM can be blocked immediately by phone after identity verification (POL-IDV-001).
+- The replacement SIM or eSIM is issued only in a store.
+- The fee is EGP 30.
+
+Time limits:
+- Blocking is immediate; the new SIM works within 1 hour.
+
+Fees and financial conditions:
+- EGP 30 (POL-PRC-002).
+
+Required supporting documents:
+- National ID.
+
+Example customer questions (English):
+- I lost my SIM, what do I do?
+
+Example customer questions (Egyptian Arabic):
+- الشريحة ضاعت، أعمل إيه؟
+
+### 12.2 POL-ACC-002 — Line Ownership Transfer
+
+Policy ID: POL-ACC-002. Version 1.0. Effective date 2026-01-15. Related policies: POL-PRC-002, POL-BIL-002.
+
+Scope: Transferring a line or home internet account to another person.
+
+Eligibility conditions:
+- No unpaid invoices on the account.
+
+Required customer information:
+- National IDs of both people.
+
+Steps and procedure:
+- Both people visit a store together with their national IDs.
+- The new owner takes over the remaining contract period.
+- The fee is EGP 50.
+
+Fees and financial conditions:
+- EGP 50 (POL-PRC-002).
+
+Required supporting documents:
+- National IDs.
+
+Example customer questions (English):
+- Can I transfer my line to my brother?
+
+Example customer questions (Egyptian Arabic):
+- ينفع أنقل الخط باسم أخويا؟
+
+### 12.3 POL-MOV-001 — Moving Home Internet to a New Address
+
+Policy ID: POL-MOV-001. Version 1.1. Effective date 2026-01-15. Related policies: POL-PKG-004, POL-CAN-002, POL-RTR-002, POL-PRC-002.
+
+Scope: Customers who move home.
+
+Eligibility conditions:
+- The new address is covered (POL-PKG-004).
+
+Required customer information:
+- Account number and the full new address.
+
+Steps and procedure:
+- The move costs EGP 150 and is completed within 10 business days.
+- The contract and package continue unchanged.
+- If the new address is not covered, the customer can cancel without an early termination fee; the router must still be returned (POL-RTR-002).
+
+Time limits:
+- 10 business days.
+
+Fees and financial conditions:
+- EGP 150 (POL-PRC-002).
+
+Exceptions:
+- The move fee is waived if the move is not completed within 10 business days.
+
+Escalation conditions:
+- A move not completed within 10 business days is escalated (high priority).
+
+Example customer questions (English):
+- I'm moving, can I take my internet with me?
+
+Example customer questions (Egyptian Arabic):
+- أنا هعزل، ينفع أنقل النت للشقة الجديدة؟
+
+## 13. Customer Identity Verification
+
+What must be verified before account or order details are discussed.
+
+### 13.1 POL-IDV-001 — Verification on Phone Calls
+
+Policy ID: POL-IDV-001. Version 1.1. Effective date 2026-01-15. Related policies: POL-IDV-002, POL-ACC-001.
+
+Scope: Calls about account, invoices, orders, tickets or line changes.
+
+Required customer information:
+- 2 of the following: account number, the last 4 digits of the national ID, the registered area (district), the amount of the last invoice.
+
+Steps and procedure:
+- Caller ID is only a hint and is never enough on its own.
+- Verify 2 of the listed items before discussing account or order details.
+- Never ask for a full card number, CVV, PIN, password or one-time code.
+- If verification fails twice, give only general information and offer a human colleague.
+
+Exceptions:
+- General policy questions do not need verification.
+
+Escalation conditions:
+- Two failed verifications: offer a human colleague.
+
+Example customer questions (English):
+- Why do you need my account number?
+
+Example customer questions (Egyptian Arabic):
+- محتاجين رقم الحساب ليه؟
+
+### 13.2 POL-IDV-002 — Calls on Behalf of the Account Holder
+
+Policy ID: POL-IDV-002. Version 1.0. Effective date 2026-01-15. Related policies: POL-IDV-001, POL-CAN-001, POL-ACC-002.
+
+Scope: Relatives calling for the account holder.
+
+Required customer information:
+- The account holder's consent on the same call.
+
+Steps and procedure:
+- Without consent only general information is given.
+- With consent the caller may report faults and ask about tickets, but may not cancel, transfer ownership or change the package.
+
+Example customer questions (English):
+- I'm calling for my father, his internet is down.
+
+Example customer questions (Egyptian Arabic):
+- أنا بكلم عن والدي، النت عنده قاطع.
+
+## 14. Subscription, Renewal and Package Changes
+
+Quota renewal, package upgrades and downgrades, and contract renewal.
+
+### 14.1 POL-SUB-001 — Early Quota Renewal
+
+Policy ID: POL-SUB-001. Version 1.1. Effective date 2026-01-15. Related policies: POL-PKG-001, POL-PRC-003.
+
+Scope: Home internet customers whose quota ran out before the end of the cycle.
+
+Eligibility conditions:
+- Active home internet account.
+
+Required customer information:
+- Account number.
+
+Steps and procedure:
+- The customer can renew the package early in the app or by phone.
+- Early renewal charges the full monthly package price on the next invoice and adds the full package quota immediately.
+- The billing cycle does not change; the regular renewal still happens on the 1st.
+- A cheaper alternative for small needs is a data add-on (POL-PRC-003).
+
+Time limits:
+- Quota is added immediately.
+
+Fees and financial conditions:
+- Full monthly package price.
+
+Example customer questions (English):
+- My quota finished, can I renew now?
+
+Example customer questions (Egyptian Arabic):
+- الباقة خلصت، ينفع أجدد دلوقتي؟
+
+### 14.2 POL-SUB-002 — Changing the Package (Upgrade or Downgrade)
+
+Policy ID: POL-SUB-002. Version 1.2. Effective date 2026-01-15. Related policies: POL-PKG-001, POL-PKG-002, POL-PRC-002, POL-PAY-004, POL-BIL-001.
+
+Scope: Home internet packages and mobile plans.
+
+Eligibility conditions:
+- Account holder (POL-IDV-002 limits callers on behalf).
+
+Required customer information:
+- Account number and the new package.
+
+Steps and procedure:
+- Upgrade: effective immediately; the price difference is charged pro rata for the remaining days of the cycle; the available quota becomes the new package quota minus the data already used in the cycle.
+- Downgrade: effective from the start of the next billing cycle.
+- The first package change in a billing cycle is free; each additional change in the same cycle costs EGP 25.
+- Changing the package does not restart the 12-month contract.
+
+Time limits:
+- Upgrade immediate; downgrade next cycle.
+
+Fees and financial conditions:
+- Extra change in the same cycle: EGP 25 (POL-PRC-002).
+
+Exceptions:
+- Phone bundles cannot be downgraded below Line 300 during the 12-month contract (POL-PAY-004).
+
+Example customer questions (English):
+- I want to upgrade to Home 400.
+- Can I change my package to a cheaper one?
+
+Example customer questions (Egyptian Arabic):
+- عايز أغير الباقة لباقة أعلى.
+- ينفع أنزل لباقة أرخص؟
+
+### 14.3 POL-SUB-003 — Contract Renewal
+
+Policy ID: POL-SUB-003. Version 1.0. Effective date 2026-01-15. Related policies: POL-CAN-002, POL-PKG-001.
+
+Scope: Home internet contracts after 12 months.
+
+Eligibility conditions:
+- The 12-month contract has ended.
+
+Steps and procedure:
+- After 12 months the subscription continues month to month at the same package price.
+- Price changes are announced by SMS at least 30 calendar days before they apply.
+- The customer may cancel month to month without an early termination fee (POL-CAN-002).
+
+Time limits:
+- 30 days notice for price changes.
+
+Example customer questions (English):
+- What happens when my contract ends?
+
+Example customer questions (Egyptian Arabic):
+- لما العقد يخلص إيه اللي بيحصل؟
+
+## 15. Installation and Technician Appointments
+
+New home internet installation, booking, rescheduling and no-shows.
+
+### 15.1 POL-INS-001 — New Home Internet Installation
+
+Policy ID: POL-INS-001. Version 1.1. Effective date 2026-01-15. Related policies: POL-APT-001, POL-PRC-002, POL-CAN-002, POL-CAN-003.
+
+Scope: New home internet subscriptions.
+
+Eligibility conditions:
+- Covered address (POL-PKG-004).
+
+Required customer information:
+- National ID and installation address.
+
+Steps and procedure:
+- After the order, a technician appointment is booked under POL-APT-001.
+- The service is activated within 7 business days of the order.
+- The installation fee is EGP 150, added to the first invoice.
+- The 12-month contract starts on the activation date.
+
+Time limits:
+- Activation within 7 business days.
+
+Fees and financial conditions:
+- EGP 150 (POL-PRC-002).
+
+Exceptions:
+- If activation is not done within 7 business days because of Orbita Connect, the installation fee is waived.
+
+Required supporting documents:
+- National ID.
+
+Escalation conditions:
+- Activation not done within 7 business days: high-priority technical ticket.
+
+Example customer questions (English):
+- How long until my new internet is installed?
+
+Example customer questions (Egyptian Arabic):
+- تركيب النت الجديد بياخد قد إيه؟
+
+### 15.2 POL-APT-001 — Booking a Technician Appointment
+
+Policy ID: POL-APT-001. Version 1.0. Effective date 2026-01-15. Related policies: POL-APT-002, POL-INS-001, POL-TEC-003.
+
+Scope: Installation, relocation and fault visits.
+
+Required customer information:
+- Account number and address.
+
+Steps and procedure:
+- Appointments are available Saturday to Thursday, 09:00 to 18:00.
+- Book at least 24 hours in advance.
+- The customer gets a 3-hour arrival window; the technician calls 30 minutes before arriving.
+
+Time limits:
+- At least 24 hours in advance.
+
+Fees and financial conditions:
+- Visit fees are in POL-TEC-003.
+
+Example customer questions (English):
+- Can the technician come on Friday?
+
+Example customer questions (Egyptian Arabic):
+- ينفع الفني ييجي يوم الجمعة؟
+
+### 15.3 POL-APT-002 — Rescheduling, No-shows and Technician Delays
+
+Policy ID: POL-APT-002. Version 1.1. Effective date 2026-01-15. Related policies: POL-APT-001, POL-PRC-002, POL-REF-002, POL-CMP-001.
+
+Scope: Booked technician appointments.
+
+Required customer information:
+- Account number or appointment reference.
+
+Steps and procedure:
+- Rescheduling or cancelling at least 24 hours before the appointment is free.
+- Rescheduling less than 24 hours before costs EGP 50.
+- If the customer is not present, the fee is EGP 100 and a new appointment is needed.
+- If the technician does not arrive within the window, any visit or installation fee for the rebooked visit is waived and EGP 50 account credit is added (POL-REF-002).
+
+Time limits:
+- Free changes 24 hours or more before.
+
+Fees and financial conditions:
+- Late reschedule EGP 50; customer no-show EGP 100 (POL-PRC-002).
+
+Escalation conditions:
+- A second technician no-show is escalated as a high-priority complaint.
+
+Example customer questions (English):
+- Can I move the technician visit to tomorrow?
+- The technician never came.
+
+Example customer questions (Egyptian Arabic):
+- عايز أأجل معاد الفني لبكرة، فيه رسوم؟
+- الفني ما جاش في المعاد.
+
+## 16. Escalation to Human Support
+
+When the assistant must transfer the caller, and safety incidents.
+
+### 16.1 POL-ESC-001 — When to Transfer to a Human Colleague
+
+Policy ID: POL-ESC-001. Version 1.2. Effective date 2026-01-15. Related policies: POL-GEN-001, POL-GEN-003, POL-ESC-002, POL-OUT-001.
+
+Scope: The AI phone assistant.
+
+Eligibility conditions:
+- Any condition below.
+
+Steps and procedure:
+- The caller asks for a human (a second request is always honoured).
+- Two policy questions in the same call cannot be answered from this knowledge base.
+- An outage reported more than 48 hours ago is still not fixed.
+- Safety incidents (POL-ESC-002), suspected fraud, or threats of legal action.
+- The caller is very upset or the assistant failed to help twice.
+- Outside 09:00-22:00 a callback ticket is created instead (POL-GEN-001).
+
+Escalation conditions:
+- The colleague receives a summary of the call.
+
+Example customer questions (English):
+- I want to speak to a manager.
+
+Example customer questions (Egyptian Arabic):
+- حولني لحد من خدمة العملاء لو سمحت.
+
+### 16.2 POL-ESC-002 — Safety Incidents
+
+Policy ID: POL-ESC-002. Version 1.0. Effective date 2026-01-15. Related policies: POL-ESC-001, POL-RTR-001.
+
+Scope: Smoke, sparks, burning smell or electric shock from a router, charger or device.
+
+Steps and procedure:
+- Tell the caller to stop using the device and unplug it only if safe.
+- If there is fire or injury, contact emergency services first.
+- Create a high-priority technical ticket and transfer to a human colleague immediately.
+
+Time limits:
+- Immediate.
+
+Escalation conditions:
+- Always transfer.
+
+Example customer questions (English):
+- My router is smoking!
+
+Example customer questions (Egyptian Arabic):
+- الراوتر طالع منه دخان!
+
+## 17. Service Availability and Technical Issues
+
+Outages, compensation, internet troubleshooting, slow speed and technician visit fees.
+
+### 17.1 POL-OUT-001 — Outages and Repair Targets
+
+Policy ID: POL-OUT-001. Version 1.2. Effective date 2026-01-15. Related policies: POL-OUT-002, POL-TEC-001, POL-TEC-003, POL-BIL-002, POL-ESC-001.
+
+Scope: Loss of home internet or mobile service.
+
+Required customer information:
+- Account number and when the service stopped.
+
+Steps and procedure:
+- An outage is a complete loss of service for 4 continuous hours or more caused by the Orbita Connect network.
+- Area outages: customers in the area receive an SMS; the repair target is 24 hours.
+- Single-line faults: after troubleshooting (POL-TEC-001), a technical ticket is created and a technician visits within 48 hours.
+- Check for an existing ticket for the same fault before creating a new one.
+
+Time limits:
+- Area repair target 24 hours; technician visit within 48 hours.
+
+Fees and financial conditions:
+- No fee when the fault is in the Orbita Connect network or router.
+
+Exceptions:
+- Service stopped because of an unpaid invoice is a suspension, not an outage (POL-BIL-002).
+
+Escalation conditions:
+- Not fixed 48 hours after the report: transfer to a human colleague (POL-ESC-001).
+
+Example customer questions (English):
+- My internet has been down since yesterday.
+- Is there an outage in my area?
+
+Example customer questions (Egyptian Arabic):
+- النت قاطع من امبارح.
+- فيه عطل في منطقتي؟
+
+### 17.2 POL-OUT-002 — Outage Compensation
+
+Policy ID: POL-OUT-002. Version 1.1. Effective date 2026-01-15. Related policies: POL-OUT-001, POL-REF-002, POL-CAN-002, POL-TEC-003, POL-REX-002.
+
+Scope: Confirmed outages of home internet or mobile service.
+
+Eligibility conditions:
+- A confirmed outage under POL-OUT-001 (area outage record or a technical ticket confirming a network fault).
+
+Required customer information:
+- Account number or the outage ticket number.
+
+Steps and procedure:
+- For each full 24 hours of confirmed outage, account credit equal to 1 day of the monthly package price (monthly price divided by 30) is added to the next invoice.
+- Outages shorter than 24 hours are not compensated.
+- The credit is added automatically once the outage ticket is closed; the customer does not need to call again.
+- The total credit in one billing cycle cannot exceed one month of the package price.
+
+Time limits:
+- Credit on the next invoice.
+
+Exceptions:
+- If a confirmed outage lasts more than 7 days in one billing cycle, the customer may also cancel without an early termination fee (POL-CAN-002).
+- Faults in the customer's home wiring or customer-owned equipment are not compensated (POL-TEC-003).
+
+Example customer questions (English):
+- Do I get compensation for the internet outage?
+- The internet was down for 3 days, what do I get?
+
+Example customer questions (Egyptian Arabic):
+- فيه تعويض عن قطع النت؟
+- النت فضل قاطع 3 أيام، هتعوضوني بإيه؟
+
+### 17.3 POL-TEC-001 — Home Internet Troubleshooting
+
+Policy ID: POL-TEC-001. Version 1.0. Effective date 2026-01-15. Related policies: POL-OUT-001, POL-PKG-001, POL-BIL-002, POL-RTR-001.
+
+Scope: First checks before creating a technical ticket.
+
+Required customer information:
+- Router light status.
+
+Steps and procedure:
+- Restart the router: unplug it for 30 seconds, then plug it back in and wait 3 minutes.
+- Check the lights: if the Internet or DSL light is off or red, the problem is on the line.
+- Test with a LAN cable to rule out a Wi-Fi problem.
+- Check that the quota is not used up (speed 256 Kbps, POL-PKG-001) and that the account is not Suspended (POL-BIL-002).
+- If the problem continues, create a technical ticket (POL-OUT-001).
+
+Example customer questions (English):
+- The router light is red.
+- Wi-Fi is connected but there is no internet.
+
+Example customer questions (Egyptian Arabic):
+- لمبة الراوتر حمرا.
+- الواي فاي متوصل بس مفيش نت.
+
+### 17.4 POL-TEC-002 — Slow Speed Complaints
+
+Policy ID: POL-TEC-002. Version 1.0. Effective date 2026-01-15. Related policies: POL-PKG-001, POL-OUT-001.
+
+Scope: Home internet slower than the package speed.
+
+Eligibility conditions:
+- The quota is not used up.
+
+Required customer information:
+- Results of the speed tests.
+
+Steps and procedure:
+- Package speeds are maximum speeds; actual speed can vary.
+- A speed complaint is accepted when 3 speed tests over a LAN cable on 2 different days are below 50 percent of the package speed.
+- If accepted, a technical ticket is created and a technician visits within 48 hours (POL-OUT-001).
+
+Time limits:
+- 3 tests on 2 different days.
+
+Exceptions:
+- Slow speed after the quota is used up is expected (256 Kbps, POL-PKG-001) and is not a fault.
+
+Example customer questions (English):
+- My internet is very slow.
+- I pay for 50 Mbps but get 10.
+
+Example customer questions (Egyptian Arabic):
+- النت بطيء جدًا.
+- أنا مشترك 50 ميجا والسرعة 10 بس.
+
+### 17.5 POL-TEC-003 — Technician Visit Fees
+
+Policy ID: POL-TEC-003. Version 1.0. Effective date 2026-01-15. Related policies: POL-OUT-001, POL-OUT-002, POL-PRC-002.
+
+Scope: Fault visits.
+
+Steps and procedure:
+- Free when the fault is in the Orbita Connect network, the line outside the home, or the provided router.
+- EGP 150 when the fault is in the customer's home wiring or customer-owned equipment; the technician confirms the cause before any work.
+
+Fees and financial conditions:
+- EGP 150 for customer-side faults (POL-PRC-002).
+
+Exceptions:
+- Customer-side faults are not compensated (POL-OUT-002).
+
+Example customer questions (English):
+- Do I pay for the technician visit?
+
+Example customer questions (Egyptian Arabic):
+- زيارة الفني عليها فلوس؟
+
+## 18. Privacy and Customer Data Handling
+
+Call recordings, data requests and sharing.
+
+### 18.1 POL-PRV-001 — Call Recordings and Transcripts
+
+Policy ID: POL-PRV-001. Version 1.0. Effective date 2026-01-15. Related policies: POL-PRV-002.
+
+Scope: Calls to customer service.
+
+Steps and procedure:
+- Calls may be recorded for quality after the caller is informed.
+- Recordings are kept for 30 days.
+- Transcripts with card numbers, national IDs and phone numbers masked are kept for 365 days.
+
+Time limits:
+- Recordings 30 days; transcripts 365 days.
+
+Example customer questions (English):
+- Is this call recorded?
+
+Example customer questions (Egyptian Arabic):
+- المكالمة دي متسجلة؟
+
+### 18.2 POL-PRV-002 — Data Access and Deletion Requests
+
+Policy ID: POL-PRV-002. Version 1.0. Effective date 2026-01-15. Related policies: POL-PRV-001.
+
+Scope: Requests to see, correct or delete personal data.
+
+Eligibility conditions:
+- Verified account holder.
+
+Required customer information:
+- Account number.
+
+Steps and procedure:
+- Requests are made in the app or in a store.
+- They are answered within 30 calendar days.
+- Invoices and records required by telecom regulations are kept for the legal period.
+
+Time limits:
+- 30 calendar days.
+
+Fees and financial conditions:
+- Free.
+
+Escalation conditions:
+- Privacy complaints go to a human colleague.
+
+Example customer questions (English):
+- I want a copy of my data.
+
+Example customer questions (Egyptian Arabic):
+- عايز نسخة من بياناتي.
+
+### 18.3 POL-PRV-003 — Sharing Customer Data
+
+Policy ID: POL-PRV-003. Version 1.0. Effective date 2026-01-15. Related policies: POL-PRV-002.
+
+Scope: Disclosure of data to third parties.
+
+Steps and procedure:
+- Data is shared only with couriers, payment processors, the installment partner and authorities when the law requires it.
+- Customer data is never sold.
+- Marketing messages are sent only with consent, which can be withdrawn in the app.
+
+Example customer questions (English):
+- Do you sell my number to advertisers?
+
+Example customer questions (Egyptian Arabic):
+- بتبيعوا رقمي لشركات الإعلانات؟
+
+## 19. Refund Exceptions and Special Cases
+
+Duplicate charges, how compensations combine, deceased account holders and goodwill credit.
+
+### 19.1 POL-REX-001 — Duplicate Charges
+
+Policy ID: POL-REX-001. Version 1.0. Effective date 2026-01-15. Related policies: POL-PAY-002, POL-CMP-003, POL-REF-001.
+
+Scope: The same invoice or order charged twice.
+
+Eligibility conditions:
+- Two successful charges confirmed by the payment team.
+
+Required customer information:
+- Account or order number, charge dates, last 4 digits of the card.
+
+Steps and procedure:
+- Check for an existing billing ticket for the same duplicate charge first.
+- Create a high-priority billing ticket.
+- The payment team confirms the duplicate within 2 business days.
+- The duplicate amount is refunded to the card within 5 business days after confirmation.
+
+Time limits:
+- Confirmation 2 business days; refund 5 business days after confirmation.
+
+Exceptions:
+- A pending (held) amount is handled under POL-PAY-002.
+
+Required supporting documents:
+- Bank statement showing both charges.
+
+Escalation conditions:
+- If a chargeback was opened, POL-CMP-003 applies.
+
+Example customer questions (English):
+- I was charged twice for my bill.
+
+Example customer questions (Egyptian Arabic):
+- اتخصم مني مرتين على نفس الفاتورة.
+
+### 19.2 POL-REX-002 — How Compensations Combine
+
+Policy ID: POL-REX-002. Version 1.0. Effective date 2026-01-15. Related policies: POL-OUT-002, POL-APT-002, POL-REF-002.
+
+Scope: Customers entitled to more than one credit.
+
+Steps and procedure:
+- Outage compensation (POL-OUT-002) and technician no-show credit (POL-APT-002) can both apply in the same cycle when they concern different events.
+- The same outage is compensated only once, even if several tickets were opened for it.
+- Credits never exceed one month of the package price per billing cycle.
+
+Example customer questions (English):
+- Can I get compensation for the outage and for the technician who didn't come?
+
+Example customer questions (Egyptian Arabic):
+- ينفع آخد تعويض عن قطع النت وكمان عن الفني اللي ما جاش؟
+
+### 19.3 POL-REX-003 — Deceased Account Holders
+
+Policy ID: POL-REX-003. Version 1.0. Effective date 2026-01-15. Related policies: POL-ESC-001, POL-CAN-002.
+
+Scope: Accounts of customers who passed away.
+
+Eligibility conditions:
+- Request by a family member or legal heir.
+
+Steps and procedure:
+- Always handled by a human colleague.
+- No early termination fee is charged; the colleague explains the required documents.
+
+Fees and financial conditions:
+- No early termination fee.
+
+Required supporting documents:
+- Explained by the colleague.
+
+Escalation conditions:
+- Always transfer.
+
+Example customer questions (English):
+- My father passed away, how do we close his line?
+
+Example customer questions (Egyptian Arabic):
+- والدي اتوفى، نقفل الخط بتاعه إزاي؟
+
+### 19.4 POL-REX-004 — Goodwill Credit
+
+Policy ID: POL-REX-004. Version 1.0. Effective date 2026-01-15. Related policies: POL-GEN-003, POL-REF-002.
+
+Scope: Discretionary credit beyond the published policies.
+
+Eligibility conditions:
+- Decided only by human colleagues.
+
+Steps and procedure:
+- Human colleagues may grant goodwill credit under internal guidelines that are not part of this knowledge base.
+- The AI assistant must not offer, promise or estimate goodwill credit.
+
+Escalation conditions:
+- Requests for compensation beyond the published policies are transferred to a human colleague.
+
+Example customer questions (English):
+- Can you give me a free month for the trouble?
+
+Example customer questions (Egyptian Arabic):
+- ممكن تدوني شهر ببلاش على البهدلة دي؟
+
+## 20. Frequently Asked Policy Questions
+
+Short answers that point to the governing policy. If a question is not answered here or above, the assistant must not guess.
+
+### 20.1 POL-FAQ-001 — Frequently Asked Questions with Policy References
+
+Policy ID: POL-FAQ-001. Version 1.0. Effective date 2026-01-15. Related policies: POL-BIL-001, POL-BIL-002, POL-OUT-002, POL-CAN-002, POL-PKG-001, POL-REF-001, POL-CAN-004, POL-WAR-001.
+
+Scope: Common caller questions.
+
+Steps and procedure:
+- When is the invoice due? By the 15th day of the month (POL-BIL-001).
+- What happens if I pay late? EGP 50 late fee on the 16th and suspension on the 25th (POL-BIL-002).
+- Do I get compensation for an outage? 1 day of the package price for each full 24 hours (POL-OUT-002).
+- How much is the early termination fee? EGP 50 per remaining month, maximum EGP 500 (POL-CAN-002).
+- What happens when my quota ends? Speed drops to 256 Kbps until renewal or an add-on (POL-PKG-001).
+- How long does a card refund take? 7 to 10 business days (POL-REF-001).
+- Can I cancel a confirmed device order? Yes, free until it is Shipped (POL-CAN-004).
+- What is the phone warranty? 12 months (POL-WAR-001).
+
+Example customer questions (English):
+- When is my bill due?
+- What happens when my quota ends?
+
+Example customer questions (Egyptian Arabic):
+- الفاتورة آخر ميعادها إمتى؟
+- لما الباقة تخلص إيه اللي بيحصل؟
+
+### 20.2 POL-FAQ-002 — Questions This Knowledge Base Does Not Answer
+
+Policy ID: POL-FAQ-002. Version 1.0. Effective date 2026-01-15. Related policies: POL-GEN-003, POL-ESC-001.
+
+Scope: Topics deliberately not covered; the assistant says it cannot confirm and offers a human colleague.
+
+Steps and procedure:
+- International roaming prices.
+- Installment interest and fees (set by InstaSplit).
+- Out-of-warranty repair prices.
+- Future offers, price changes and network expansion dates.
+- Corporate and business plans.
+- Prepaid lines and recharge offers.
+- Amounts of goodwill credit.
+
+Escalation conditions:
+- After two unanswered policy questions the assistant transfers the caller (POL-ESC-001).
+
+Example customer questions (English):
+- How much is roaming in Saudi Arabia?
+- Do you have business plans for my company?
+
+Example customer questions (Egyptian Arabic):
+- التجوال في السعودية بكام؟
+- عندكم باقات للشركات؟
+
+SYNTHETIC DEMO POLICY DATA — NOT REAL COMPANY POLICY. End of document.
